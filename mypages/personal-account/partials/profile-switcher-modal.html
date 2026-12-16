@@ -1,0 +1,144 @@
+<!-- Модальное окно выбора профиля -->
+<div class="modal fade" id="profileSwitcherModal" tabindex="-1" role="dialog"
+  aria-labelledby="profileSwitcherModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-400" role="document">
+    <div class="modal-content g-rounded-15 g-overflow-hidden g-brd-none">
+      <!-- Заголовок -->
+      <div class="modal-header align-items-center g-brd-none g-px-15 g-py-15">
+        <h2 class="h5 g-font-weight-600 mb-0" id="profileSwitcherModalTitle">
+          Выберите профиль
+        </h2>
+
+        <button class="close g-font-size-24" type="button" data-dismiss="modal" aria-label="Закрыть окно">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body g-px-0 g-py-0">
+        <!-- Поиск аккаунта -->
+        <div class="input-group g-px-10 g-py-8">
+          <div class="input-group-prepend">
+            <span class="input-group-text g-bg-transparent g-brd-none g-color-gray-dark-v5 g-pr-5">
+              <i class="fa fa-search" aria-hidden="true"></i>
+            </span>
+          </div>
+
+          <label class="sr-only" for="profileSwitcherSearch">
+            Поиск аккаунта
+          </label>
+
+          <input class="form-control g-bg-transparent g-brd-none g-box-shadow-none g-font-size-14"
+            id="profileSwitcherSearch" type="search" placeholder="Поиск">
+        </div>
+        <!-- Список аккаунтов -->
+        <div class="list-group list-group-flush g-brd-bottom g-brd-gray-light-v4">
+          
+          <!-- Выбранный аккаунт -->
+          <button
+            class="list-group-item list-group-item-action d-flex align-items-center w-100 g-bg-white g-brd-none g-box-shadow-none g-cursor-pointer g-color-main text-left g-rounded-0 g-px-12 g-py-12"
+            style="outline: none;" type="button" aria-pressed="true">
+            <img class="g-width-30 g-height-30 rounded-circle g-mr-8" src="../assets/img/user-avatar.png" alt="">
+
+            <span class="media-body g-overflow-hidden g-line-height-1_2">
+              <strong class="d-block g-color-gray-dark-v2 g-font-size-14 text-truncate g-mb-5">
+                Акмаев Эмиль Ильдарович
+              </strong>
+
+              <small class="d-block g-color-gray-dark-v5 g-font-size-12 text-truncate">
+                АО «ТАИФ»
+              </small>
+            </span>
+
+            <i class="fa fa-check g-color-primary g-ml-10" aria-hidden="true"></i>
+          </button>
+          <!-- Обычный аккаунт -->
+          <button
+            class="list-group-item list-group-item-action d-flex align-items-center w-100 g-bg-white g-brd-none g-box-shadow-none g-cursor-pointer g-color-main text-left g-rounded-0 g-px-12 g-py-12"
+            style="outline: none;" type="button" aria-pressed="false">
+            <img class="g-width-30 g-height-30 rounded-circle g-mr-8" src="../assets/img/user-avatar.png" alt="">
+
+            <span class="media-body g-overflow-hidden g-line-height-1_2">
+              <strong class="d-block g-color-gray-dark-v2 g-font-size-14 text-truncate g-mb-5">
+                Акмаев Эмиль Ильдарович
+              </strong>
+
+              <small class="d-block g-color-gray-dark-v5 g-font-size-12 text-truncate">
+                АО «ТАИФ-НК»
+              </small>
+            </span>
+          </button>
+
+          <button
+            class="list-group-item list-group-item-action d-flex align-items-center w-100 g-bg-white g-brd-none g-box-shadow-none g-cursor-pointer g-color-main text-left g-rounded-0 g-px-12 g-py-12"
+            style="outline: none;" type="button" aria-pressed="false">
+            <img class="g-width-30 g-height-30 rounded-circle g-mr-8" src="../assets/img/user-avatar.png" alt="">
+
+            <span class="media-body g-overflow-hidden g-line-height-1_2">
+              <strong class="d-block g-color-gray-dark-v2 g-font-size-14 text-truncate g-mb-5">
+                Акмаев Эмиль Ильдарович
+              </strong>
+
+              <small class="d-block g-color-gray-dark-v5 g-font-size-12 text-truncate">
+                АО «ТАИФ-НК АЗС 1»
+              </small>
+            </span>
+          </button>
+
+          <button
+            class="list-group-item list-group-item-action d-flex align-items-center w-100 g-bg-white g-brd-none g-box-shadow-none g-cursor-pointer g-color-main text-left g-rounded-0 g-px-12 g-py-12"
+            style="outline: none;" type="button" aria-pressed="false">
+            <img class="g-width-30 g-height-30 rounded-circle g-mr-8" src="../assets/img/user-avatar.png" alt="">
+
+            <span class="media-body g-overflow-hidden g-line-height-1_2">
+              <strong class="d-block g-color-gray-dark-v2 g-font-size-14 text-truncate g-mb-5">
+                Акмаев Эмиль Ильдарович
+              </strong>
+
+              <small class="d-block g-color-gray-dark-v5 g-font-size-12 text-truncate">
+                АО «ТАИФ-НК АЗС 2»
+              </small>
+            </span>
+          </button>
+
+          <button
+            class="list-group-item list-group-item-action d-flex align-items-center w-100 g-bg-white g-brd-none g-box-shadow-none g-cursor-pointer g-color-main text-left g-rounded-0 g-px-12 g-py-12"
+            style="outline: none;" type="button" aria-pressed="false">
+            <img class="g-width-30 g-height-30 rounded-circle g-mr-8" src="../assets/img/user-avatar.png" alt="">
+
+            <span class="media-body g-overflow-hidden g-line-height-1_2">
+              <strong class="d-block g-color-gray-dark-v2 g-font-size-14 text-truncate g-mb-5">
+                Акмаев Эмиль Ильдарович
+              </strong>
+
+              <small class="d-block g-color-gray-dark-v5 g-font-size-12 text-truncate">
+                АО «ТАИФ-НК АЗС 3»
+              </small>
+            </span>
+          </button>
+        </div>
+      </div>
+      <!-- Нижняя часть модального окна -->
+      <div class="modal-footer justify-content-between g-brd-none g-px-15 g-py-15">
+
+        <button
+          class="btn flex-fill g-bg-transparent g-color-primary g-brd-none g-box-shadow-none g-rounded-5 g-cursor-pointer g-px-15 g-py-8 g-font-weight-600"
+          style="outline: none;" type="button">
+          Выйти из аккаунта
+        </button>
+
+        <button
+          class="btn flex-fill g-bg-primary-opacity-0_1 g-bg-primary--hover g-color-primary g-color-white--hover g-brd-none g-box-shadow-none g-rounded-5 g-cursor-pointer g-px-15 g-py-8 g-font-weight-600"
+          style="outline: none;" type="button">
+          <i class="fa fa-plus g-mr-8" aria-hidden="true"></i>
+          Добавить аккаунт
+        </button>
+      </div>
+      <!-- Конец modal-footer -->
+
+    </div>
+    <!-- Конец modal-content -->
+
+  </div>
+  <!-- Конец modal-dialog -->
+
+</div>
+<!-- Конец modal -->

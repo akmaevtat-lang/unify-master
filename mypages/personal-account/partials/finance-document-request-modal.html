@@ -1,0 +1,58 @@
+<!-- Модальное окно запроса документа -->
+<div class="modal fade" id="documentRequestModal" tabindex="-1" role="dialog"
+  aria-labelledby="documentRequestModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-400" role="document">
+    <div class="modal-content g-bg-white g-rounded-15 g-brd-none g-overflow-hidden u-shadow-v1-6">
+      <div class="modal-header align-items-center g-brd-none g-pa-15">
+        <h2 class="g-font-size-16 g-line-height-1_6 g-font-weight-600 g-color-gray-dark-v2 mb-0"
+          id="documentRequestModalTitle">
+          Запрос документа
+        </h2>
+
+        <button class="btn btn-link g-color-gray-dark-v3 g-font-size-20 g-box-shadow-none g-pa-0" type="button"
+          data-dismiss="modal" aria-label="Закрыть окно">
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <form action="#" method="post">
+        <div class="modal-body g-px-15 g-pt-10 g-pb-0">
+          <fieldset class="g-brd-none g-pa-0 mb-0">
+            <legend class="sr-only">Способы получения документа</legend>
+
+            <label class="d-flex align-items-center u-check g-pl-30 g-mb-20">
+              <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox"
+                name="documentDelivery[]" value="edo" checked>
+              <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0">
+                <i class="fa" data-check-icon="&#xf00c;"></i>
+              </span>
+              <span>ЭДО</span>
+            </label>
+
+            <label class="d-flex align-items-center u-check g-pl-30 mb-0">
+              <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox"
+                name="documentDelivery[]" value="post">
+              <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0">
+                <i class="fa" data-check-icon="&#xf00c;"></i>
+              </span>
+              <span>Почта</span>
+            </label>
+          </fieldset>
+        </div>
+
+        <div class="modal-footer justify-content-end g-brd-none g-pa-15">
+          <button
+            class="btn btn-link g-height-45 g-color-primary g-font-weight-600 g-text-underline--none--hover g-box-shadow-none g-px-15 g-py-10"
+            type="button" data-dismiss="modal">
+            Отмена
+          </button>
+
+          <button class="btn u-btn-primary g-height-45 g-rounded-6 g-font-weight-600 g-px-15 g-py-10" type="button">
+            Отправить запрос
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+<!-- Модальное окно запроса документа закрыто -->

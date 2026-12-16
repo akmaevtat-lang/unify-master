@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Торговые сессии | Биржевые продукты</title>
+  <link rel="shortcut icon" href="../../html/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+  <link rel="stylesheet" href="../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../html/assets/css/unify-globals.css">
+  <link rel="stylesheet" href="assets/market.css">
+</head>
+<body class="g-bg-gray-light-v5">
+  <div data-include="../personal-account/partials/header.html" data-resolve-include-urls
+    data-active-tab="bp-market" data-tab-style="secondary"></div>
+  <div data-include="../personal-account/partials/breadcrumbs.html" data-page-title="Торговые сессии"
+    data-breadcrumb-root-title="Биржевые продукты" data-breadcrumb-root-url="./index.html"></div>
+
+  <main class="bp-market">
+    <header class="g-mb-20">
+      <h1 class="h3 g-color-gray-dark-v2 g-font-weight-600 mb-0">Торговые сессии</h1>
+    </header>
+
+    <div class="bp-layout">
+      <aside class="u-accordion g-bg-white g-brd-around g-brd-gray-light-v4 g-rounded-5">
+        <div class="u-accordion__header g-pa-0">
+          <h2 class="h6 mb-0">
+            <button type="button" class="btn btn-block d-flex align-items-center text-left u-btn-white
+              g-color-main g-font-weight-600 g-pa-15" id="bpFilterToggle" data-toggle="collapse"
+              data-target="#bpFilterBody" aria-expanded="true" aria-controls="bpFilterBody">
+              <i class="fa fa-sliders g-color-primary g-mr-8" aria-hidden="true"></i>
+              <span class="flex-grow-1">Фильтр торговых сессий</span>
+              <span class="u-accordion__control-icon g-color-primary g-ml-5" aria-hidden="true">
+                <i class="fa fa-angle-down"></i>
+                <i class="fa fa-angle-up"></i>
+              </span>
+            </button>
+          </h2>
+        </div>
+        <div class="collapse show" id="bpFilterBody" role="region" aria-labelledby="bpFilterToggle">
+          <form id="bpFilters" class="u-accordion__body g-brd-top g-brd-gray-light-v4 g-pa-15">
+            <fieldset class="g-mb-20">
+              <legend class="g-font-size-14 g-font-weight-600 g-mb-8">Показать сессии</legend>
+              <div class="btn-group d-flex">
+                <label class="u-check flex-fill mb-0">
+                  <input class="sr-only" type="radio" name="view" value="all" checked>
+                  <span class="btn btn-sm btn-block u-btn-outline-lightgray g-color-white--checked g-bg-primary--checked g-px-5 rounded-0">Все</span>
+                </label>
+                <label class="u-check flex-fill mb-0">
+                  <input class="sr-only" type="radio" name="view" value="favorites">
+                  <span class="btn btn-sm btn-block u-btn-outline-lightgray g-color-white--checked g-bg-primary--checked g-brd-left-none g-px-5 rounded-0">Избранные</span>
+                </label>
+                <label class="u-check flex-fill mb-0">
+                  <input class="sr-only" type="radio" name="view" value="bids">
+                  <span class="btn btn-sm btn-block u-btn-outline-lightgray g-color-white--checked g-bg-primary--checked g-brd-left-none g-px-5 rounded-0">С заявками</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group g-mb-20">
+              <label class="g-font-weight-600" for="bpSeller">Продавец</label>
+              <select class="custom-select g-brd-gray-light-v2 g-brd-primary--focus g-rounded-5" id="bpSeller" name="seller">
+                <option value="">Все</option>
+              </select>
+            </div>
+
+            <fieldset class="g-mb-20">
+              <legend class="g-font-size-14 g-font-weight-600 g-mb-8">Способ проведения</legend>
+              <div class="btn-group d-flex">
+                <label class="u-check flex-fill mb-0">
+                  <input class="sr-only" type="radio" name="auction" value="" checked>
+                  <span class="btn btn-sm btn-block u-btn-outline-lightgray g-color-white--checked g-bg-primary--checked rounded-0">Все</span>
+                </label>
+                <label class="u-check flex-fill mb-0">
+                  <input class="sr-only" type="radio" name="auction" value="ВА">
+                  <span class="btn btn-sm btn-block u-btn-outline-lightgray g-color-white--checked g-bg-primary--checked g-brd-left-none rounded-0">ВА</span>
+                </label>
+                <label class="u-check flex-fill mb-0">
+                  <input class="sr-only" type="radio" name="auction" value="ГА">
+                  <span class="btn btn-sm btn-block u-btn-outline-lightgray g-color-white--checked g-bg-primary--checked g-brd-left-none rounded-0">ГА</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group g-mb-20">
+              <label class="g-font-weight-600" for="bpDelivery">Месяц поставки</label>
+              <select class="custom-select g-brd-gray-light-v2 g-brd-primary--focus g-rounded-5" id="bpDelivery" name="delivery">
+                <option value="">Все</option>
+              </select>
+            </div>
+
+            <button type="reset" class="btn u-btn-darkgray g-rounded-5">Сбросить фильтры</button>
+          </form>
+        </div>
+      </aside>
+
+      <section class="bp-results" aria-labelledby="bpResultsTitle">
+        <h2 class="sr-only" id="bpResultsTitle">Список торговых сессий</h2>
+        <form class="input-group g-mb-10" id="bpSearchForm" role="search">
+          <label for="bpSearch" class="sr-only">Номер сессии или наименование товара</label>
+          <input class="form-control" id="bpSearch" name="query" type="search"
+            placeholder="Номер сессии / наименование товара">
+          <div class="input-group-append">
+            <button class="btn u-btn-primary g-px-18" type="submit" aria-label="Найти сессии">
+              <i class="fa fa-search" aria-hidden="true"></i>
+            </button>
+          </div>
+        </form>
+        <div class="d-flex flex-wrap justify-content-between g-mb-10 g-font-size-13 g-color-gray-dark-v3">
+          <span>Демонстрационные данные</span>
+          <span id="bpResultCount" role="status" aria-atomic="true"></span>
+        </div>
+
+        <div class="table-responsive g-bg-white g-rounded-5" role="region" aria-label="Таблица торговых сессий" tabindex="0">
+          <table class="table table-bordered table-striped table-hover mb-0 bp-table">
+            <thead>
+              <tr>
+                <th scope="col">Тип / номер сессии</th>
+                <th scope="col">Предмет торгов, информация о лоте, детали</th>
+                <th scope="col">Время сессии <span class="d-block g-font-size-12">(МСК)</span></th>
+                <th scope="col">Предложение / спрос</th>
+                <th scope="col">Продано</th>
+              </tr>
+            </thead>
+            <tbody id="bpSessionList"></tbody>
+          </table>
+        </div>
+        <p id="bpEmpty" class="text-center g-bg-white g-brd-around g-brd-gray-light-v4 g-pa-20 g-mt-10 mb-0" hidden>
+          Торговые сессии не найдены. Измените условия поиска или сбросьте фильтры.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal fade" id="bpAuctionModal" tabindex="-1" role="dialog"
+    aria-labelledby="bpAuctionModalTitle" aria-hidden="true">
+    <div class="modal-dialog bp-auction-dialog" role="document">
+      <div class="modal-content g-rounded-15 g-brd-none">
+        <div class="modal-header align-items-start g-pa-20">
+          <div class="d-flex flex-wrap align-items-center flex-grow-1 g-mr-15">
+            <h2 class="h5 g-font-weight-600 g-mr-15 g-my-5" id="bpAuctionModalTitle">Торговая сессия</h2>
+            <a class="btn btn-sm u-btn-outline-primary g-rounded-5 g-my-5" data-auction-detached
+              target="_blank" rel="noopener">
+              <i class="fa fa-external-link g-mr-3" aria-hidden="true"></i> В отдельной вкладке
+            </a>
+          </div>
+          <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть аукцион">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body g-bg-gray-light-v5 g-pa-15 g-pa-20--sm"
+          data-include="./partials/auction-content.html" data-auction-content></div>
+      </div>
+    </div>
+  </div>
+
+  <div data-include="./partials/order-modal.html"></div>
+
+  <template id="bpSessionRow">
+    <tr>
+      <td class="bp-id-cell">
+        <div class="bp-session-id">
+          <div class="bp-session-order text-center">
+            <span class="d-block" data-text="order"></span>
+            <button class="btn btn-link bp-favorite" type="button" aria-pressed="false" data-favorite>
+              <i class="fa fa-star-o" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="bp-session-meta">
+            <div class="d-flex flex-wrap align-items-center">
+              <button class="btn bp-auction-badge" type="button" data-auction-badge></button>
+              <strong class="g-ml-8" data-text="id"></strong>
+              <span class="g-ml-5 g-font-size-12" data-text="tax"></span>
+            </div>
+            <span class="d-block g-mt-5 g-font-size-12">Поставка: <span data-text="deliveryLabel"></span></span>
+          </div>
+        </div>
+      </td>
+      <td>
+        <a class="d-inline-block g-color-primary g-font-weight-600" data-text="product" data-auction-link></a>
+        <span class="d-block g-mt-5" data-text="seller"></span>
+        <span class="d-block g-font-size-12 g-mt-5" data-text="lot"></span>
+      </td>
+      <td class="text-center text-nowrap">
+        <i class="fa fa-clock-o g-color-gray-dark-v4 g-mr-3" aria-hidden="true"></i>
+        <span data-text="hours"></span>
+      </td>
+      <td class="bp-quotes">
+        <div>
+          <span class="d-block g-font-size-12 g-color-gray-dark-v3">Предложение</span>
+          <span data-text="offer"></span>
+        </div>
+        <div>
+          <span class="d-block g-font-size-12 g-color-gray-dark-v3">Спрос</span>
+          <span data-text="demand"></span>
+        </div>
+      </td>
+      <td class="text-center text-nowrap" data-text="sold"></td>
+    </tr>
+  </template>
+
+  <script src="../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+  <script src="../personal-account/assets/js/includes.js"></script>
+  <script type="module" src="assets/market.js"></script>
+  <script type="module" src="assets/auction.js"></script>
+</body>
+</html>

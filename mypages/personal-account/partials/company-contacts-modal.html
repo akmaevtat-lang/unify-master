@@ -1,0 +1,142 @@
+<!-- Настройка контактов компании -->
+<div class="modal fade" id="companyContactsModal" tabindex="-1" role="dialog"
+  aria-labelledby="companyContactsModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-600" role="document">
+    <div class="modal-content g-bg-gray-light-v5 g-rounded-15 g-brd-none g-overflow-hidden">
+      <div class="modal-header align-items-center g-brd-none g-px-20 g-py-20">
+        <h2 class="h5 g-font-weight-600 mb-0" id="companyContactsModalTitle">
+          Контакты
+        </h2>
+
+        <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body g-px-20 g-py-0">
+        <section class="g-bg-white g-rounded-10 g-pa-20 g-mb-15" aria-labelledby="contactsAddedTitle">
+          <div class="d-flex align-items-center justify-content-between g-mb-15">
+            <h3 class="g-font-size-15 g-font-weight-600 mb-0" id="contactsAddedTitle">
+              Добавленные контакты
+            </h3>
+
+            <button class="btn btn-link g-color-red g-font-size-13 g-pa-0" type="button"
+              data-company-contacts-clear>
+              Удалить все
+            </button>
+          </div>
+
+          <div data-company-contacts-selected></div>
+
+          <p class="g-color-gray-light-v1 g-font-size-13 mb-0 d-none" data-company-contacts-selected-empty>
+            Ни одного контакта не добавлено
+          </p>
+        </section>
+
+        <section class="g-bg-white g-rounded-10 g-pa-20 g-mb-20" aria-labelledby="contactsAddTitle">
+          <h3 class="g-font-size-15 g-font-weight-600 g-mb-15" id="contactsAddTitle">
+            Добавить контакт
+          </h3>
+
+          <ul class="nav u-nav-v1-1 u-nav-primary g-brd-bottom g-brd-primary g-mb-20" role="tablist">
+            <li class="nav-item">
+              <a class="nav-link active g-bg-primary--active g-color-white--active g-rounded-5 g-rounded-bottom-0"
+                id="contactsEmployeesTab" data-toggle="tab" href="#contactsEmployeesPane" role="tab"
+                aria-controls="contactsEmployeesPane" aria-selected="true">
+                Из сотрудников
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link g-bg-primary--active g-color-white--active g-rounded-5 g-rounded-bottom-0"
+                id="contactsManualTab" data-toggle="tab" href="#contactsManualPane" role="tab"
+                aria-controls="contactsManualPane" aria-selected="false">
+                Новый контакт
+              </a>
+            </li>
+          </ul>
+
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="contactsEmployeesPane" role="tabpanel"
+              aria-labelledby="contactsEmployeesTab">
+              <label for="companyContactEmployee">Сотрудник</label>
+              <div class="d-flex flex-column flex-sm-row align-items-stretch">
+                <select class="form-control g-brd-gray-light-v3 g-rounded-6 g-mb-10 g-mb-0--sm g-mr-10--sm"
+                  id="companyContactEmployee" data-company-contact-employee>
+                  <option value="employee-akmaev" data-name="Акмаев Эмиль Ильдарович"
+                    data-position="Снабженец"
+                    data-email="eakmaev@taif.ru" data-phone="+7 937 623-03-93"
+                    data-avatar="../assets/img/user-avatar.png">Акмаев Эмиль Ильдарович</option>
+                  <option value="employee-petrov" data-name="Петров Виталий Витальевич"
+                    data-position="Финансовый директор"
+                    data-email="v.petrov@taif.ru" data-phone="+7 917 445-28-10"
+                    data-avatar="../assets/img/user-avatar.png">Петров Виталий Витальевич</option>
+                  <option value="employee-alekseev" data-name="Алексеев Андрей Викторович"
+                    data-position="Менеджер"
+                    data-email="a.alekseev@taif.ru" data-phone="+7 987 231-44-02"
+                    data-avatar="../assets/img/user-avatar.png">Алексеев Андрей Викторович</option>
+                </select>
+
+                <button class="btn u-btn-primary g-rounded-5 g-px-20" type="button"
+                  data-company-contact-add-employee>
+                  Добавить
+                </button>
+              </div>
+              <small class="form-text g-color-gray-dark-v5">
+                Список формируется из раздела «Сотрудники»
+              </small>
+            </div>
+
+            <div class="tab-pane fade" id="contactsManualPane" role="tabpanel"
+              aria-labelledby="contactsManualTab">
+              <form data-company-contact-manual-form>
+                <div class="form-group">
+                  <label for="companyContactFullName">ФИО</label>
+                  <input class="form-control g-brd-gray-light-v3 g-rounded-6" id="companyContactFullName"
+                    name="fullName" type="text" placeholder="Иванов Иван Иванович" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="companyContactPosition">Должность</label>
+                  <input class="form-control g-brd-gray-light-v3 g-rounded-6" id="companyContactPosition"
+                    name="position" type="text" placeholder="Например, менеджер" pattern=".*\S.*" required>
+                </div>
+
+                <div class="row">
+                  <div class="col-sm-6">
+                    <div class="form-group">
+                      <label for="companyContactPhone">Телефон</label>
+                      <input class="form-control g-brd-gray-light-v3 g-rounded-6" id="companyContactPhone"
+                        name="phone" type="tel" placeholder="+7 999 000-00-00" required>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="form-group">
+                      <label for="companyContactEmail">Email</label>
+                      <input class="form-control g-brd-gray-light-v3 g-rounded-6" id="companyContactEmail"
+                        name="email" type="email" placeholder="name@company.ru" required>
+                    </div>
+                  </div>
+                </div>
+
+                <button class="btn u-btn-primary g-rounded-5 g-px-20" type="submit">
+                  Добавить контакт
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="modal-footer g-brd-none g-px-20 g-py-20">
+        <button class="btn btn-link g-color-primary g-text-underline--none--hover g-px-15" type="button"
+          data-dismiss="modal">
+          Отмена
+        </button>
+        <button class="btn u-btn-primary g-rounded-5 g-px-20" type="button" data-company-contacts-save>
+          Сохранить
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Настройка контактов компании закрыта -->

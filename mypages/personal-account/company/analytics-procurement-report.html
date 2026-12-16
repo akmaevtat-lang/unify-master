@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Отчет по проведенным закупкам | Личный кабинет</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <!-- Верхняя сервисная панель -->
+    <div data-include="../partials/header.html"></div>
+
+    <!-- Хлебные крошки -->
+    <div data-include="../partials/breadcrumbs.html" data-parent-title="Аналитика"
+      data-parent-url="../company/analytics.html" data-page-title="Отчет по проведенным закупкам"></div>
+
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+          <!-- Сайдбар -->
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="analytics"></aside>
+
+          <!-- Основное содержимое -->
+          <div class="col-lg-9">
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+            <h1 class="h3 g-font-weight-600 g-color-gray-dark-v2 g-mb-20">
+              Отчет по проведенным закупкам
+            </h1>
+
+            <!-- Параметры отчета -->
+            <section class="g-bg-white g-rounded-15 g-pa-20" aria-labelledby="reportParametersTitle">
+              <h2 class="h5 g-font-weight-500 g-color-gray-dark-v2 g-mb-20" id="reportParametersTitle">
+                Параметры отчета
+              </h2>
+
+              <form action="#" method="get">
+                <!-- Период отчета -->
+                <div class="row g-mx-minus-10">
+                  <div class="col-md-4 g-px-10 g-mb-20">
+                    <label class="g-color-gray-dark-v3 g-mb-5" for="reportDateType">По</label>
+                    <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2" id="reportDateType"
+                      name="dateType">
+                      <option selected>Дате завершения</option>
+                      <option>Дате публикации</option>
+                      <option>Дате подведения итогов</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-4 g-px-10 g-mb-20">
+                    <label class="g-color-gray-dark-v3 g-mb-5" for="reportStartDate">Начало периода</label>
+                    <div class="input-group">
+                      <div class="input-group-prepend">
+                        <span class="input-group-text g-height-45 g-bg-white g-color-gray-dark-v5 g-brd-gray-light-v2 g-brd-right-0 g-rounded-left-5">
+                          <i class="fa fa-calendar-o" aria-hidden="true"></i>
+                        </span>
+                      </div>
+                      <input
+                        class="form-control g-height-45 g-brd-gray-light-v2 g-brd-left-0 g-rounded-right-5 g-box-shadow-none"
+                        id="reportStartDate" name="startDate" type="text" value="01.05.2026">
+                    </div>
+                  </div>
+
+                  <div class="col-md-4 g-px-10 g-mb-20">
+                    <label class="g-color-gray-dark-v3 g-mb-5" for="reportEndDate">Конец периода</label>
+                    <div class="input-group">
+                      <div class="input-group-prepend">
+                        <span class="input-group-text g-height-45 g-bg-white g-color-gray-dark-v5 g-brd-gray-light-v2 g-brd-right-0 g-rounded-left-5">
+                          <i class="fa fa-calendar-o" aria-hidden="true"></i>
+                        </span>
+                      </div>
+                      <input
+                        class="form-control g-height-45 g-brd-gray-light-v2 g-brd-left-0 g-rounded-right-5 g-box-shadow-none"
+                        id="reportEndDate" name="endDate" type="text" value="05.06.2026">
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Дополнительные параметры -->
+                <fieldset class="g-brd-none g-pa-0 g-mb-20">
+                  <legend class="sr-only">Дополнительные параметры отчета</legend>
+
+                  <label class="d-flex align-items-center u-check g-pl-30 g-mb-15">
+                    <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="totalsOnly">
+                    <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0">
+                      <i class="fa" data-check-icon="&#xf00c;"></i>
+                    </span>
+                    <span>Только итоги</span>
+                  </label>
+
+                  <label class="d-flex align-items-center u-check g-pl-30 mb-0">
+                    <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox"
+                      name="suspiciousDealsOnly">
+                    <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0">
+                      <i class="fa" data-check-icon="&#xf00c;"></i>
+                    </span>
+                    <span>Только сомнительные сделки</span>
+                  </label>
+                </fieldset>
+
+                <div class="form-group g-mb-20">
+                  <label class="g-color-gray-dark-v3 g-mb-5" for="priceReductionCalculation">
+                    Расчет снижения цены
+                  </label>
+                  <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2"
+                    id="priceReductionCalculation" name="priceReductionCalculation">
+                    <option selected>От начальной цены заказчика</option>
+                    <option>От последнего предложения</option>
+                  </select>
+                </div>
+
+                <div class="form-group g-mb-20">
+                  <label class="g-color-gray-dark-v3 g-mb-5" for="reportCustomer">Заказчик</label>
+                  <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2" id="reportCustomer"
+                    name="customer">
+                    <option selected>Все</option>
+                    <option>ТАИФ</option>
+                    <option>ТАИФ-НК</option>
+                  </select>
+                </div>
+
+                <div class="form-group g-mb-20">
+                  <label class="g-color-gray-dark-v3 g-mb-5" for="reportResponsiblePerson">
+                    Ответственное лицо / подразделение
+                  </label>
+                  <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2"
+                    id="reportResponsiblePerson" name="responsiblePerson">
+                    <option selected>Все</option>
+                    <option>Отдел снабжения</option>
+                    <option>Отдел закупок ТАИФ-НК</option>
+                  </select>
+                </div>
+
+                <div class="form-group g-mb-20">
+                  <label class="g-color-gray-dark-v3 g-mb-5" for="reportClassifier">Классификатор</label>
+                  <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2" id="reportClassifier"
+                    name="classifier">
+                    <option selected>Все</option>
+                    <option>Строительно-монтажные работы</option>
+                    <option>Нефтепродукты</option>
+                  </select>
+                </div>
+
+                <button class="btn u-btn-primary g-rounded-6 g-font-weight-600 g-px-20 g-py-10" type="submit">
+                  Сформировать
+                </button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Мобильный сайдбар -->
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="analytics"></div>
+
+  <!-- Выбор профиля -->
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+  <script src="../../../html/assets/js/hs.core.js"></script>
+  <script src="../../../html/assets/js/custom.js"></script>
+  <script src="../assets/js/includes.js"></script>
+</body>
+
+</html>

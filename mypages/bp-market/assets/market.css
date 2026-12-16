@@ -1,0 +1,183 @@
+.bp-market {
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.bp-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 270px) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+#bpFilters .u-check input:focus-visible + .btn {
+  outline: 2px solid #467f16;
+  outline-offset: 1px;
+}
+
+.bp-table {
+  min-width: 900px;
+}
+
+.bp-table thead th {
+  padding: 14px 12px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.bp-table tbody td {
+  padding: 12px;
+  vertical-align: top;
+}
+
+.bp-table .bp-id-cell,
+.bp-table .bp-quotes {
+  padding: 0;
+}
+
+.bp-session-id {
+  display: grid;
+  grid-template-columns: 44px auto;
+  min-width: 190px;
+}
+
+.bp-session-order {
+  border-right: 1px solid #dee2e6;
+  padding: 12px 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.bp-session-meta,
+.bp-quotes > div {
+  padding: 12px;
+}
+
+.bp-quotes {
+  min-width: 155px;
+}
+
+.bp-quotes > div + div {
+  border-top: 1px solid #dee2e6;
+}
+
+.bp-favorite {
+  padding: 4px;
+  color: #8a6800;
+  font-size: 17px;
+}
+
+.bp-favorite:hover,
+.bp-favorite:focus {
+  color: #654d00;
+}
+
+.bp-auction-badge {
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: #437e1e;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.bp-auction-badge--dutch {
+  background: #5655b5;
+}
+
+.bp-auction-badge:hover,
+.bp-auction-badge:focus {
+  color: #fff;
+}
+
+.bp-auction-dialog {
+  max-width: 1120px;
+}
+
+.bp-auction-params {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px 12px;
+}
+
+.bp-auction-params dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.bp-auction-book th,
+.bp-auction-book td,
+.bp-auction-deals th,
+.bp-auction-deals td {
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.bp-auction-book th,
+.bp-auction-book td {
+  vertical-align: middle;
+  font-variant-numeric: tabular-nums;
+}
+
+.bp-book-summary {
+  background-color: #f0f2f5;
+}
+
+.bp-book-bids tr:first-child > td {
+  border-top: 2px solid #d5a92a;
+}
+
+.bp-book-best {
+  font-weight: 600;
+}
+
+.bp-book-volume {
+  min-width: 70px;
+  background-image: linear-gradient(to right, var(--bp-volume-color) var(--bp-volume), transparent var(--bp-volume));
+  background-origin: content-box;
+  background-clip: content-box;
+  text-indent: 4px;
+}
+
+.bp-book-offers {
+  --bp-volume-color: #dcedd0;
+}
+
+.bp-book-bids {
+  --bp-volume-color: #f7dddb;
+}
+
+@media (max-width: 575.98px) {
+  .bp-auction-book th,
+  .bp-auction-book td {
+    padding: 6px;
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 576px) {
+  .bp-auction-dialog {
+    width: calc(100% - 32px);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .bp-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .bp-market {
+    padding: 12px;
+  }
+
+  .bp-auction-dialog {
+    margin: 0;
+  }
+
+  .bp-auction-dialog .modal-content {
+    min-height: 100vh;
+    border-radius: 0 !important;
+  }
+}

@@ -1,0 +1,34 @@
+<div class="d-flex flex-column flex-md-row align-items-stretch align-items-md-center justify-content-between g-mb-20">
+  <form class="w-100 g-width-280--md g-mb-10 g-mb-0--md" role="search">
+    <label class="sr-only" for="registrySearch">Поиск компании</label>
+    <div class="input-group">
+      <input class="form-control form-control-md g-brd-gray-light-v2 g-brd-right-0 g-box-shadow-none g-rounded-left-5"
+        id="registrySearch" name="registrySearch" type="search" placeholder="Поиск">
+      <div class="input-group-append">
+        <button class="btn g-bg-primary g-bg-primary-opacity-0_8--hover g-color-white g-brd-none g-px-15"
+          type="submit" aria-label="Найти компанию">
+          <i class="fa fa-search" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </form>
+
+  <div class="d-flex align-items-center justify-content-end">
+    <button class="btn btn-link g-color-gray-dark-v3 g-color-primary--hover g-font-weight-600
+      g-text-underline--none--hover g-box-shadow-none" type="button" data-toggle="modal" data-target="#registryFilterModal">
+      <i class="fa fa-filter g-mr-8" aria-hidden="true"></i>
+      Фильтр
+      <span class="badge g-bg-red g-color-white g-rounded-50x g-ml-5 g-font-size-12 g-px-5 g-py-2 d-none"
+        data-registry-filter-count aria-live="polite" aria-atomic="true"></span>
+    </button>
+    <button class="btn u-btn-primary g-rounded-6 g-font-weight-600 g-px-15 g-py-10"
+      type="button" data-toggle="modal" data-target="#registryAddCompanyModal">
+      <i class="fa fa-plus g-mr-5" aria-hidden="true"></i>
+      Добавить
+    </button>
+  </div>
+</div>
+<div class="d-none g-mb-15" data-registry-invitation-feedback>
+  <span role="status" data-registry-invitation-message></span>
+  <a class="d-none g-ml-5" data-registry-email-draft>Открыть черновик письма</a>
+</div>

@@ -1,0 +1,151 @@
+<!-- Модальное окно лицензий и услуг -->
+<div class="modal fade" id="licensesServicesModal" tabindex="-1" role="dialog"
+  aria-labelledby="licensesServicesModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-600" role="document">
+    <div class="modal-content g-max-height-90vh g-bg-gray-light-v5 g-rounded-15 g-brd-gray-light-v4 g-overflow-hidden u-shadow-v1-6">
+      <div class="modal-header align-items-center g-brd-none g-pa-15">
+        <h2 class="g-font-size-16 g-line-height-1_6 g-font-weight-600 g-color-gray-dark-v2 mb-0"
+          id="licensesServicesModalTitle">Лицензии и услуги</h2>
+        <button class="btn btn-link g-color-gray-dark-v3 g-font-size-20 g-box-shadow-none g-pa-0" type="button"
+          data-dismiss="modal" aria-label="Закрыть окно">
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-body g-overflow-y-auto g-px-20 g-pt-0 g-pb-25">
+        <section class="g-pos-rel g-overflow-hidden g-rounded-15 g-bg-green g-color-white g-pa-20 g-mb-20"
+          style="background-image: linear-gradient(95deg, #00c750 1%, #3a935b 96%);" aria-label="Помощь с подбором лицензии">
+          <div class="g-pos-rel g-z-index-1 g-max-width-500">
+            <h3 class="g-font-size-16 g-font-weight-500 g-color-white g-mb-5">Подберите лицензию для вашей компании</h3>
+            <p class="g-font-size-14 g-line-height-1_6 g-mb-25">
+              Подберите лицензию и услуги под задачи вашей компании.<br class="d-none d-md-block">
+              Участвуйте в закупках, публикуйте процедуры и расширяйте круг надежных контрагентов
+            </p>
+            <button class="btn u-btn-white g-color-gray-dark-v2 g-rounded-5 g-font-weight-500 g-px-15 g-py-8" type="button">
+              Написать менеджеру
+            </button>
+          </div>
+          <img class="d-none d-md-block g-pos-abs g-bottom-0 g-right-0" src="../assets/img/finance-licenses-headset.png"
+            width="214" height="143" alt="" aria-hidden="true">
+        </section>
+
+        <ul class="nav u-nav-v1-1 u-nav-primary u-nav-rounded-5 g-brd-bottom g-brd-primary g-mb-25" role="tablist">
+          <li class="nav-item">
+            <a class="nav-link active g-rounded-5 g-rounded-bottom-0" id="licensesTariffsTab" data-toggle="tab"
+              href="#licensesTariffsPane" role="tab" aria-controls="licensesTariffsPane" aria-selected="true">Тарифы</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link g-rounded-5 g-rounded-bottom-0" id="licensesServicesTab" data-toggle="tab"
+              href="#licensesServicesPane" role="tab" aria-controls="licensesServicesPane" aria-selected="false">Услуги</a>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="licensesTariffsPane" role="tabpanel" aria-labelledby="licensesTariffsTab">
+            <section class="g-bg-white g-rounded-15 g-overflow-hidden g-mb-15" aria-labelledby="corporateTariffsTitle">
+              <h3 class="g-font-size-16 g-font-weight-500 g-color-gray-dark-v2 g-pa-20 g-mb-0" id="corporateTariffsTitle">
+                <i class="fa fa-shopping-cart g-color-primary g-mr-10" aria-hidden="true"></i>Корпоративные закупки
+              </h3>
+              <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                  <thead><tr><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Наименование</th><th class="text-right g-width-150 g-font-size-12 g-font-weight-500 g-px-15 g-py-12 g-brd-top-0">Стоимость ₽</th><th class="g-width-160 g-brd-top-0"><span class="sr-only">Действие</span></th></tr></thead>
+                  <tbody>
+                    <tr><td class="g-px-20 g-py-12">Организатор, 12 мес <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td><td class="text-right text-nowrap g-px-15 g-py-12">80 000,00</td><td class="text-right g-px-15 g-py-10"><button class="btn u-btn-primary g-rounded-5 g-font-size-12 g-px-10 g-py-5" type="button">Выставить счет</button></td></tr>
+                    <tr><td class="g-px-20 g-py-12">Организатор, 18 мес <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td><td class="text-right text-nowrap g-px-15 g-py-12">112 000,00</td><td class="text-right g-px-15 g-py-10"><button class="btn u-btn-primary g-rounded-5 g-font-size-12 g-px-10 g-py-5" type="button">Выставить счет</button></td></tr>
+                    <tr><td class="g-px-20 g-py-12">Организатор, 24 мес <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td><td class="text-right text-nowrap g-px-15 g-py-12">137 000,00</td><td class="text-right g-px-15 g-py-10"><button class="btn u-btn-primary g-rounded-5 g-font-size-12 g-px-10 g-py-5" type="button">Выставить счет</button></td></tr>
+                    <tr><td class="g-px-20 g-py-12">Участник, 3 мес <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td><td class="text-right text-nowrap g-px-15 g-py-12">57 000,00</td><td class="text-right g-px-15 g-py-10"><button class="btn u-btn-primary g-rounded-5 g-font-size-12 g-px-10 g-py-5" type="button">Выставить счет</button></td></tr>
+                    <tr><td class="g-px-20 g-py-12">Участник, 6 мес <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td><td class="text-right text-nowrap g-px-15 g-py-12">96 000,00</td><td class="text-right g-px-15 g-py-10"><button class="btn u-btn-primary g-rounded-5 g-font-size-12 g-px-10 g-py-5" type="button">Выставить счет</button></td></tr>
+                    <tr><td class="g-px-20 g-py-12">Участник, 12 мес <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td><td class="text-right text-nowrap g-px-15 g-py-12">174 000,00</td><td class="text-right g-px-15 g-py-10"><button class="btn u-btn-primary g-rounded-5 g-font-size-12 g-px-10 g-py-5" type="button">Выставить счет</button></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="g-bg-white g-rounded-15 g-overflow-hidden g-mb-15" aria-labelledby="assetTariffsTitle">
+              <h3 class="g-font-size-16 g-font-weight-500 g-color-gray-dark-v2 g-pa-20 g-mb-0" id="assetTariffsTitle">
+                <i class="fa fa-gavel g-color-primary g-mr-10" aria-hidden="true"></i>Реализация активов
+              </h3>
+              <div class="table-responsive">
+                <table class="table g-mb-20">
+                  <tbody>
+                    <tr class="g-bg-white"><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12">Аукцион с депозитом</th><th class="text-right g-font-size-12 g-font-weight-500 g-px-20 g-py-12">Стоимость ₽</th></tr>
+                    <tr><td class="g-px-20 g-py-12">Организация</td><td class="text-right g-px-20 g-py-12">Бесплатно</td></tr>
+                    <tr><td class="g-px-20 g-py-12">Участие</td><td class="text-right g-px-20 g-py-12">% от стартовой цены лота <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td></tr>
+                  </tbody>
+                </table>
+                <table class="table g-mb-20">
+                  <tbody>
+                    <tr class="g-bg-white"><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12">Аукцион с обеспечением</th><th class="text-right g-font-size-12 g-font-weight-500 g-px-20 g-py-12">Стоимость ₽</th></tr>
+                    <tr><td class="g-px-20 g-py-12">Организация</td><td class="text-right g-px-20 g-py-12">Лицензия <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i> + % от сделки <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td></tr>
+                    <tr><td class="g-px-20 g-py-12">Участие</td><td class="text-right g-px-20 g-py-12">Бесплатно</td></tr>
+                  </tbody>
+                </table>
+                <table class="table mb-0">
+                  <tbody>
+                    <tr class="g-bg-white"><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12">Открытый конкурентный лист</th><th class="text-right g-font-size-12 g-font-weight-500 g-px-20 g-py-12">Стоимость ₽</th></tr>
+                    <tr><td class="g-px-20 g-py-12">Организация</td><td class="text-right g-px-20 g-py-12">Лицензия <i class="fa fa-info-circle g-color-primary g-ml-3" aria-hidden="true"></i></td></tr>
+                    <tr><td class="g-px-20 g-py-12">Участие</td><td class="text-right g-px-20 g-py-12">Бесплатно</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="g-bg-white g-rounded-15 g-overflow-hidden" aria-labelledby="exchangeTariffsTitle">
+              <h3 class="g-font-size-16 g-font-weight-500 g-color-gray-dark-v2 g-pa-20 g-mb-0" id="exchangeTariffsTitle">
+                <i class="fa fa-line-chart g-color-primary g-mr-10" aria-hidden="true"></i>Биржевые продукты
+              </h3>
+              <div class="table-responsive">
+                <table class="table mb-0">
+                  <thead><tr><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Стоимость</th><th class="text-right g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Стоимость ₽</th></tr></thead>
+                  <tbody><tr><td class="g-px-20 g-py-12">Организация</td><td class="text-right g-px-20 g-py-12">Индивидуально</td></tr><tr><td class="g-px-20 g-py-12">Участие</td><td class="text-right g-px-20 g-py-12">Бесплатно</td></tr></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <div class="tab-pane fade" id="licensesServicesPane" role="tabpanel" aria-labelledby="licensesServicesTab">
+            <section class="g-bg-white g-rounded-15 g-overflow-hidden g-mb-15" aria-labelledby="certificationServiceTitle">
+              <div class="g-pa-20">
+                <h3 class="g-font-size-16 g-font-weight-500 g-color-gray-dark-v2 g-mb-20" id="certificationServiceTitle">
+                  <i class="fa fa-certificate g-color-blue g-mr-10" aria-hidden="true"></i>Сертификация компании
+                </h3>
+                <ul class="list-unstyled g-color-gray-dark-v3 g-font-size-14 g-line-height-1_6 mb-0">
+                  <li class="g-mb-8"><i class="fa fa-check g-color-primary g-mr-15" aria-hidden="true"></i>Официальный статус проверенной компании на площадке</li>
+                  <li class="g-mb-8"><i class="fa fa-check g-color-primary g-mr-15" aria-hidden="true"></i>Сопровождение закупочных процедур</li>
+                  <li><i class="fa fa-check g-color-primary g-mr-15" aria-hidden="true"></i>Помощь операторов</li>
+                </ul>
+              </div>
+              <div class="table-responsive"><table class="table mb-0"><thead><tr><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Наименование</th><th class="text-right g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Стоимость ₽</th></tr></thead><tbody><tr><td class="g-px-20 g-py-12">Сертификация, 12 мес</td><td class="text-right g-px-20 g-py-12">12 600,00</td></tr></tbody></table></div>
+            </section>
+
+            <section class="g-bg-white g-rounded-15 g-overflow-hidden g-mb-15" aria-labelledby="analyticsServiceTitle">
+              <div class="g-pa-20">
+                <h3 class="g-font-size-16 g-font-weight-500 g-color-gray-dark-v2 g-mb-20" id="analyticsServiceTitle">
+                  <i class="fa fa-bar-chart g-color-primary g-mr-10" aria-hidden="true"></i>Аналитика по участникам корпоративных закупок
+                </h3>
+                <p class="g-color-gray-dark-v3 g-font-size-14 g-line-height-1_6 mb-0">Неограниченное количество запросов на выявление взаимосвязей поставщиков в тендерах заказчика</p>
+              </div>
+              <div class="table-responsive"><table class="table mb-0"><thead><tr><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Наименование</th><th class="text-right g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Стоимость ₽</th></tr></thead><tbody><tr><td class="g-px-20 g-py-12">Аналитика, 12 мес</td><td class="text-right g-px-20 g-py-12">117 200,00</td></tr></tbody></table></div>
+            </section>
+
+            <section class="g-bg-white g-rounded-15 g-overflow-hidden" aria-labelledby="exchangeStatisticsTitle">
+              <div class="g-pa-20">
+                <h3 class="g-font-size-16 g-font-weight-500 g-color-gray-dark-v2 g-mb-20" id="exchangeStatisticsTitle">
+                  <i class="fa fa-bar-chart g-color-primary g-mr-10" aria-hidden="true"></i>Статистика биржевых продуктов
+                </h3>
+                <p class="g-color-gray-dark-v3 g-font-size-14 g-line-height-1_6 mb-0">Информация об объемах и ценах реализуемой продукции в секторе биржевых продуктов</p>
+              </div>
+              <div class="table-responsive">
+                <table class="table mb-0">
+                  <thead><tr><th class="g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Наименование</th><th class="text-right g-font-size-12 g-font-weight-500 g-px-20 g-py-12 g-brd-top-0">Стоимость ₽</th></tr></thead>
+                  <tbody><tr><td class="g-px-20 g-py-12">Статистика БП, 3 мес</td><td class="text-right g-px-20 g-py-12">12 600,00</td></tr><tr><td class="g-px-20 g-py-12">Статистика БП, 6 мес</td><td class="text-right g-px-20 g-py-12">21 600,00</td></tr><tr><td class="g-px-20 g-py-12">Статистика БП, 12 мес</td><td class="text-right g-px-20 g-py-12">28 800,00</td></tr></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Модальное окно лицензий и услуг закрыто -->

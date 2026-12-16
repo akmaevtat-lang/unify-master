@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <!-- Title -->
+    <title>Мой профиль | Личный кабинет</title>
+
+    <!-- Required Meta Tags Always Come First -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+    <!-- CSS Global Compulsory -->
+    <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+    <!-- CSS Unify -->
+    <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+    <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+    <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+    <!-- CSS Customization -->
+    <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+  </head>
+   
+  <body class="g-bg-gray-light-v5">
+    <main>
+       <!-- Верхняя сервисная панель -->
+    <div data-include="../partials/header.html"></div>
+     <!-- Хлебные крошки -->
+    <div
+        data-include="../partials/breadcrumbs.html"
+        data-page-title="Мой профиль"
+    ></div>
+    <!-- Сайдбар левый -->
+      <section class="g-bg-gray-light-v5">
+    <div class="container g-py-30">
+      <div class="row">
+
+        <aside
+          class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg"
+          data-include="../partials/sidebar.html"
+          data-active-item="profile"
+        ></aside>
+
+        <div class="col-lg-9">
+          <!-- Кнопка мобильного меню -->
+          <div data-include="../partials/mobile-sidebar-button.html"></div>
+          
+          <div
+            data-include="../partials/profile-tabs.html"
+            data-active-tab="profile"
+          ></div>
+
+          <!-- Заголовок страницы для доступности -->
+          <h1 class="sr-only">Мой профиль</h1>
+
+          <!-- Содержимое вкладки «Профиль» -->
+          <div class="row">
+
+            <!-- Левая колонка: фотография и имя -->
+            <div class="col-lg-4 g-mb-20 g-mb-0--lg">
+              <!-- Здесь будет карточка пользователя -->
+               <figure class="g-bg-white g-rounded-15 g-pa-25 g-ma-0 text-center">
+                  <!-- Аватар -->
+                  <img
+                    class="g-width-100 g-height-100 rounded-circle g-mb-20"
+                    src="../assets/img/user-avatar.png"
+                    alt=""
+                  >
+
+                  <!-- Выбор фотографии -->
+                  <div class="g-mb-20">
+                    <label
+                      class="btn g-bg-primary-opacity-0_1 g-bg-primary--hover g-color-primary g-color-white--hover g-brd-none g-box-shadow-none g-rounded-5 g-cursor-pointer g-px-15 g-py-8 g-font-weight-600"
+                      for="profilePhoto"
+                    >
+                      Загрузить
+                    </label>
+
+                    <input
+                      class="sr-only"
+                      id="profilePhoto"
+                      name="profilePhoto"
+                      type="file"
+                      accept="image/jpeg,image/png"
+                    >
+                  </div>
+
+                  <!-- Имя пользователя -->
+                  <figcaption>
+                    <h2 class="h5 g-font-weight-600 g-color-gray-dark-v2 g-mb-0">
+                      Акмаев Эмиль Ильдарович
+                    </h2>
+                  </figcaption>
+                </figure>
+            </div>
+            <!-- Левая колонка закрыта: фотография и имя -->
+            <!-- Правая колонка: данные профиля -->
+            <div class="col-lg-8">
+              <!-- Здесь будут общие данные, контакты и компании -->
+               <section
+                class="g-bg-white g-rounded-15 g-pa-20 g-mb-20"
+                aria-labelledby="profileGeneralTitle"
+              >
+                <!-- Заголовок карточки -->
+                <h2
+                  class="h5 g-color-gray-dark-v2 g-mb-20"
+                  id="profileGeneralTitle"
+                >
+                  <i class="fa fa-user g-color-primary g-mr-8" aria-hidden="true"></i>
+                  Общие данные
+                </h2>
+
+                <!-- Фамилия -->
+                <div class="form-group g-mb-15">
+                  <label class="g-mb-5" for="profileLastName">
+                    Фамилия
+                    <span class="g-color-red" aria-hidden="true">*</span>
+                  </label>
+
+                  <input
+                    class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                    id="profileLastName"
+                    name="lastName"
+                    type="text"
+                    autocomplete="family-name"
+                    value="Акмаев"
+                    required
+                  >
+                </div>
+
+                <!-- Имя -->
+                <div class="form-group g-mb-15">
+                  <label class="g-mb-5" for="profileFirstName">
+                    Имя
+                    <span class="g-color-red" aria-hidden="true">*</span>
+                  </label>
+
+                  <input
+                    class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                    id="profileFirstName"
+                    name="firstName"
+                    type="text"
+                    autocomplete="given-name"
+                    value="Эмиль"
+                    required
+                  >
+                </div>
+
+                <!-- Отчество -->
+                <div class="form-group g-mb-15">
+                  <label class="g-mb-5" for="profileMiddleName">
+                    Отчество
+                  </label>
+
+                  <input
+                    class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                    id="profileMiddleName"
+                    name="middleName"
+                    type="text"
+                    autocomplete="additional-name"
+                    value="Ильдарович"
+                  >
+                </div>
+
+                <!-- Должность в компании -->
+                <div class="form-group g-mb-20">
+                  <label class="g-mb-5" for="profileJobTitle">
+                    Должность в компании
+                  </label>
+
+                  <input
+                    class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                    id="profileJobTitle"
+                    name="jobTitle"
+                    type="text"
+                    autocomplete="organization-title"
+                  >
+                </div>
+
+                <!-- Системная информация -->
+                <dl class="mb-0">
+
+                  <div class="g-mb-15">
+                    <dt class="g-font-weight-400 g-color-gray-dark-v3 g-mb-5">
+                      Зарегистрирован в системе
+                    </dt>
+
+                    <dd class="g-font-weight-600 g-color-gray-dark-v2 mb-0">
+                      <time datetime="2026-06-05">5 июня 2026</time>
+                    </dd>
+                  </div>
+
+                  <div>
+                    <dt class="g-font-weight-400 g-color-gray-dark-v3 g-mb-5">
+                      Подтверждён компанией
+                    </dt>
+
+                    <dd class="g-font-weight-600 g-color-gray-dark-v2 mb-0">
+                      <time datetime="2026-06-05">5 июня 2026</time>
+                    </dd>
+                  </div>
+
+                </dl>
+              </section>
+              <!-- Общие данные закрыты -->
+              <!-- Контакты -->
+              <section
+                class="g-bg-white g-rounded-15 g-pa-20 g-mb-20"
+                aria-labelledby="profileContactsTitle"
+              >
+                <h2
+                  class="h5 g-color-gray-dark-v2 g-mb-20"
+                  id="profileContactsTitle"
+                >
+                  <i
+                    class="fa fa-phone g-color-primary g-mr-8"
+                    aria-hidden="true"
+                  ></i>
+                  Контакты
+                </h2>
+
+                <!-- Здесь будут телефон и электронная почта -->
+                <!-- Телефон -->
+                <div class="form-group g-mb-15">
+                  <label class="g-mb-5" for="profilePhone">
+                    Телефон
+                    <span class="g-color-red" aria-hidden="true">*</span>
+                  </label>
+
+                  <div class="input-group">
+
+                    <!-- Код страны -->
+                    <div class="input-group-prepend">
+                      <select
+                        class="form-control form-control-md g-width-100 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6 g-rounded-right-0"
+                        id="profilePhoneCountry"
+                        name="phoneCountry"
+                        aria-label="Код страны"
+                      >
+                        <option value="+7" selected>RU +7</option>
+                      </select>
+                    </div>
+
+                    <!-- Номер телефона -->
+                    <input
+                      class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6 g-rounded-left-0"
+                      id="profilePhone"
+                      name="phone"
+                      type="tel"
+                      autocomplete="tel-national"
+                      value="(937) 623 03-90"
+                      required
+                    >
+
+                  </div>
+                </div>
+                <!-- Электронная почта -->
+                <div class="form-group mb-0">
+                  <label class="g-mb-5" for="profileEmail">
+                    E-mail
+                    <span class="g-color-red" aria-hidden="true">*</span>
+                  </label>
+
+                  <input
+                    class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                    id="profileEmail"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    value="eakmaev@taif.ru"
+                    required
+                  >
+
+                  <small class="d-block g-color-primary g-font-size-12 g-font-weight-600 g-mt-5">
+                    E-mail подтвержден
+                  </small>
+                </div>
+              </section>
+              <!-- Контакты закрыты -->
+              <!-- Мои компании -->
+              <section
+                class="g-bg-white g-rounded-15 g-pa-20"
+                aria-labelledby="profileCompaniesTitle"
+              >
+                <!-- Заголовок карточки -->
+                <div class="d-flex align-items-center justify-content-between g-mb-15">
+
+                  <h2
+                    class="h5 g-color-gray-dark-v2 mb-0"
+                    id="profileCompaniesTitle"
+                  >
+                    <i
+                      class="fa fa-building g-color-primary g-mr-8"
+                      aria-hidden="true"
+                    ></i>
+                    Мои компании
+                  </h2>
+
+                  <a
+                    class="d-inline-flex align-items-center g-color-primary g-color-primary--hover g-text-underline--none--hover"
+                    href="#!"
+                  >
+                    Все
+                    <i
+                      class="fa fa-angle-right g-ml-8"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+
+                </div>
+
+                <!-- Список компаний -->
+                <div class="list-group list-group-flush">
+                <!-- Компания -->
+                <a
+                  class="list-group-item list-group-item-action d-flex align-items-center g-bg-transparent g-color-main g-brd-none g-px-0 g-py-8"
+                  href="#!"
+                >
+                  <img
+                    class="g-width-40 g-height-40 g-rounded-5 g-mr-12"
+                    src="../assets/img/company-logo.png"
+                    alt="Логотип компании ТАИФ-НК"
+                  >
+
+                  <span class="media-body g-line-height-1_2">
+                    <strong class="d-block g-font-size-14 g-font-weight-600">
+                      ООО «ТАИФ-НК»
+                    </strong>
+
+                    <small class="d-block g-color-gray-dark-v5 g-font-size-12 g-mt-3">
+                      ИНН: 12345678901
+                    </small>
+                  </span>
+
+                  <i
+                    class="fa fa-sign-out g-color-gray-light-v2 g-ml-10"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+                <!-- Компания -->
+                <a
+                  class="list-group-item list-group-item-action d-flex align-items-center g-bg-transparent g-color-main g-brd-none g-px-0 g-py-8"
+                  href="#!"
+                >
+                  <img
+                    class="g-width-40 g-height-40 g-rounded-5 g-mr-12"
+                    src="../assets/img/company-logo.png"
+                    alt="Логотип компании ТАИФ-НК"
+                  >
+
+                  <span class="media-body g-line-height-1_2">
+                    <strong class="d-block g-font-size-14 g-font-weight-600">
+                      ООО «МХ 1» (Онлайнконтракт)
+                    </strong>
+
+                    <small class="d-block g-color-gray-dark-v5 g-font-size-12 g-mt-3">
+                      ИНН: 12345678901
+                    </small>
+                  </span>
+
+                  <i
+                    class="fa fa-sign-out g-color-gray-light-v2 g-ml-10"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+                <!-- Компания -->
+                <a
+                  class="list-group-item list-group-item-action d-flex align-items-center g-bg-transparent g-color-main g-brd-none g-px-0 g-py-8"
+                  href="#!"
+                >
+                  <img
+                    class="g-width-40 g-height-40 g-rounded-5 g-mr-12"
+                    src="../assets/img/company-logo.png"
+                    alt="Логотип компании ТАИФ-НК"
+                  >
+
+                  <span class="media-body g-line-height-1_2">
+                    <strong class="d-block g-font-size-14 g-font-weight-600">
+                      НЛМК
+                    </strong>
+
+                    <small class="d-block g-color-gray-dark-v5 g-font-size-12 g-mt-3">
+                      ИНН: 12345678901
+                    </small>
+                  </span>
+
+                  <i
+                    class="fa fa-sign-out g-color-gray-light-v2 g-ml-10"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+
+              </section>
+            </div>
+            <!-- Правая колонка закрыта: данные профиля -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+    </main>
+    <!-- Мобильный сайдбар -->
+    <div
+      data-include="../partials/mobile-sidebar-modal.html"
+      data-active-item="profile"
+    ></div>
+
+    <!-- Выбор профиля -->
+    <div data-include="../partials/profile-switcher-modal.html"></div>
+
+    <!-- JS Global Compulsory -->
+    <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+    <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+    <script src="../../../html/assets/vendor/popper.min.js"></script>
+    <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+
+    <!-- JS Unify -->
+    <script src="../../../html/assets/js/hs.core.js"></script>
+
+    <!-- JS Custom -->
+    <script src="../../../html/assets/js/custom.js"></script>
+    <!-- Загрузка общих частей страницы -->
+    <script src="../assets/js/includes.js"></script>
+  </body>
+</html>

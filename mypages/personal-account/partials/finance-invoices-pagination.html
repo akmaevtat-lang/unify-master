@@ -1,0 +1,59 @@
+<!-- Пагинация счетов -->
+<div class="d-flex flex-column flex-md-row align-items-center justify-content-between g-mt-20">
+  <nav aria-label="Страницы счетов">
+    <ul class="list-inline d-flex flex-wrap justify-content-center mb-0">
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 u-pagination-v1__item--disabled g-rounded-5 g-pa-7-14"
+          href="#!" aria-label="Первая страница" aria-disabled="true">
+          <i class="fa fa-angle-double-left" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 u-pagination-v1__item--disabled g-rounded-5 g-pa-7-14"
+          href="#!" aria-label="Предыдущая страница" aria-disabled="true">
+          <i class="fa fa-angle-left" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 u-pagination-v1-4--active g-rounded-5 g-pa-7-14"
+          href="#!" aria-current="page">1</a>
+      </li>
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 g-rounded-5 g-pa-7-14" href="#!">2</a>
+      </li>
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 g-rounded-5 g-pa-7-14" href="#!">3</a>
+      </li>
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 g-rounded-5 g-pa-7-14" href="#!">4</a>
+      </li>
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 g-rounded-5 g-pa-7-14" href="#!">5</a>
+      </li>
+      <li class="list-inline-item g-mr-2">
+        <a class="u-pagination-v1__item u-pagination-v1-4 g-rounded-5 g-pa-7-14" href="#!"
+          aria-label="Следующая страница">
+          <i class="fa fa-angle-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li class="list-inline-item">
+        <a class="u-pagination-v1__item u-pagination-v1-4 g-rounded-5 g-pa-7-14" href="#!"
+          aria-label="Последняя страница">
+          <i class="fa fa-angle-double-right" aria-hidden="true"></i>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="d-flex align-items-center g-mt-15 g-mt-0--md">
+    <label class="sr-only" for="invoicesPerPage">Количество счетов на странице</label>
+    <select class="form-control g-width-80 g-height-40 g-rounded-5 g-mr-15" id="invoicesPerPage"
+      name="invoicesPerPage">
+      <option selected>10</option>
+      <option>20</option>
+      <option>50</option>
+    </select>
+    <span class="text-nowrap g-color-gray-dark-v5">Всего: 500</span>
+  </div>
+</div>
+<!-- Пагинация счетов закрыта -->

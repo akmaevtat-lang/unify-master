@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <!-- Title -->
+  <title>Сотрудники | Личный кабинет</title>
+
+  <!-- Required Meta Tags Always Come First -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <!-- CSS Global Compulsory -->
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+  <!-- CSS Unify -->
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+  <!-- CSS Customization -->
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <!-- Верхняя сервисная панель -->
+    <div data-include="../partials/header.html"></div>
+    <!-- Хлебные крошки -->
+    <div data-include="../partials/breadcrumbs.html" data-page-title="Сотрудники"></div>
+    <!-- Сайдбар левый -->
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="employees"></aside>
+
+          <div class="col-lg-9">
+            <!-- Кнопка мобильного меню -->
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+
+            <!-- Вкладки Сотрудники и Отделы -->
+            <div data-include="../partials/employees-tabs.html" data-active-tab="employees"></div>
+            <!-- Вкладки Сотрудники и Отделы закрыта -->
+            <h1 class="sr-only">Сотрудники компании</h1>
+            <!-- Поиск и действия -->
+            <div
+              class="d-flex flex-column flex-md-row align-items-stretch align-items-md-center justify-content-between g-mb-20">
+              <!-- Поиск сотрудников -->
+              <form class="w-100 g-width-280--md g-mb-10 g-mb-0--md" role="search">
+                <label class="sr-only" for="employeeSearch">
+                  Поиск сотрудников
+                </label>
+
+                <div class="input-group">
+
+                  <input
+                    class="form-control form-control-md g-brd-gray-light-v2 g-brd-right-0 g-box-shadow-none g-rounded-left-5 g-overflow-hidden"
+                    id="employeeSearch" name="employeeSearch" type="search" placeholder="Поиск">
+
+                  <div class="input-group-append">
+                    <button class="btn g-bg-primary g-bg-primary-opacity-0_8--hover g-color-white g-brd-none g-px-15"
+                      type="submit" aria-label="Найти сотрудника">
+                      <i class="fa fa-search" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Приглашение сотрудника -->
+              <button
+                class="btn align-self-stretch align-self-md-center g-bg-primary-opacity-0_1 g-bg-primary--hover g-color-primary g-color-white--hover g-brd-none g-box-shadow-none g-rounded-6 g-font-weight-600 g-px-15 g-py-10"
+                type="button" data-toggle="modal" data-target="#employeesInviteModal">
+                <i class="fa fa-plus g-mr-8" aria-hidden="true"></i>
+                Пригласить
+              </button>
+            </div>
+            <!-- Поиск и действия закрыты -->
+            <!-- Таблица сотрудников -->
+            <div data-include="../partials/employees-table.html"></div>
+            <!-- Таблица закрыта -->
+             <div data-include="../partials/pagination.html"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  
+
+  <!-- Приглашение сотрудников -->
+  <div data-include="../partials/employees-invite-modal.html"></div>
+
+  <!-- Мобильный сайдбар -->
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="employees"></div>
+
+  <!-- Выбор профиля -->
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+
+
+  <!-- JS Global Compulsory -->
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+
+  <!-- JS Unify -->
+  <script src="../../../html/assets/js/hs.core.js"></script>
+
+  <!-- JS Custom -->
+  <script src="../../../html/assets/js/custom.js"></script>
+  <!-- Загрузка общих частей страницы -->
+  <script src="../assets/js/includes.js"></script>
+  <!-- Поведение формы приглашения сотрудников -->
+<script src="../assets/js/employees-invite.js"></script>
+</body>
+
+</html>

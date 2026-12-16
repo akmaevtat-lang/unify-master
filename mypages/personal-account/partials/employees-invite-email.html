@@ -1,0 +1,68 @@
+<form id="employeesInviteEmailForm">
+    <div class="g-bg-white g-rounded-10 g-pa-15 g-mb-20">
+        <div class="form-group">
+            <label for="inviteEmail">
+                Эл. почта сотрудника <span class="g-color-red">*</span>
+            </label>
+            <input class="form-control g-rounded-5 g-brd-gray-light-v2 g-py-10" id="inviteEmail" name="email"
+                type="email" autocomplete="email" placeholder="ivanov@mail.ru" required>
+        </div>
+
+        <div class="form-group">
+            <label for="inviteLastName">
+                Фамилия <span class="g-color-red">*</span>
+            </label>
+            <input class="form-control g-rounded-5 g-brd-gray-light-v2 g-py-10" id="inviteLastName" name="lastName"
+                type="text" autocomplete="family-name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="inviteFirstName">
+                Имя <span class="g-color-red">*</span>
+            </label>
+            <input class="form-control g-rounded-5 g-brd-gray-light-v2 g-py-10" id="inviteFirstName" name="firstName"
+                type="text" autocomplete="given-name" required>
+        </div>
+        <div class="form-group">
+            <label for="inviteMiddleName">Отчество</label>
+            <input class="form-control g-rounded-5 g-brd-gray-light-v2 g-py-10" id="inviteMiddleName" name="middleName"
+                type="text" autocomplete="additional-name">
+        </div>
+
+        <div class="form-group mb-0">
+            <label for="invitePosition">Должность</label>
+            <input class="form-control g-rounded-5 g-brd-gray-light-v2 g-py-10" id="invitePosition" name="position"
+                type="text" autocomplete="organization-title">
+        </div>
+    </div>
+    <!-- Роли сотрудников -->
+    <div data-include="../partials/employees-invite-roles.html"></div>
+    <!-- Доступы специалиста -->
+    <div data-include="../partials/employees-specialist-access.html"></div>
+
+<button
+  class="btn btn-block u-btn-primary
+         g-rounded-5 g-font-weight-600 g-py-10"
+  type="submit"
+  data-invite-submit
+  disabled
+>
+  <i class="fa fa-paper-plane g-mr-5" aria-hidden="true"></i>
+  Пригласить
+</button>
+
+<div class="d-flex align-items-start g-bg-white g-rounded-10 g-pa-15 g-mt-15 g-mb-20">
+  <i
+    class="fa fa-clock-o
+           g-color-gray-dark-v5
+           g-mt-3 g-mr-10"
+    aria-hidden="true"
+  ></i>
+
+  <p class="g-color-gray-dark-v2 g-font-size-14 mb-0">
+    Ссылка действительна в течение 24 часов.
+    Сотрудник присоединится к компании после перехода
+    по ссылке в письме
+  </p>
+</div>
+</form>

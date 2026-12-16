@@ -1,0 +1,80 @@
+<!-- Модальное окно оформления профиля компании на странице "Профиль компании" вкладка "О компании" -->
+<div
+  class="modal fade"
+  id="companyBrandingModal"
+  tabindex="-1"
+  role="dialog"
+  aria-labelledby="companyBrandingModalTitle"
+  aria-hidden="true"
+>
+  <div
+    class="modal-dialog modal-dialog-centered g-max-width-400"
+    role="document"
+  >
+    <div class="modal-content g-rounded-15 g-overflow-hidden g-brd-none">
+
+      <!-- Заголовок -->
+      <div class="modal-header align-items-center g-brd-none g-px-20 g-py-15">
+        <h2
+          class="h5 g-font-weight-600 mb-0"
+          id="companyBrandingModalTitle"
+        >
+          Оформление профиля
+        </h2>
+
+        <button
+          class="close g-font-size-24"
+          type="button"
+          data-dismiss="modal"
+          aria-label="Закрыть окно"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <!-- Содержимое -->
+      <div class="modal-body g-px-20 g-pt-5 g-pb-20">
+
+        <!-- Логотип компании -->
+        <div class="text-center g-mb-25">
+          <img
+            class="g-width-120 g-height-120 g-rounded-15 g-mb-10"
+            src="../assets/img/company-logo.png"
+            alt="Логотип компании ТАИФ"
+          >
+
+          <!-- Кнопка-заглушка -->
+          <div>
+            <button
+              class="btn g-bg-primary-opacity-0_1 g-bg-primary--hover g-color-primary g-color-white--hover g-brd-none g-rounded-5 g-font-weight-600 g-px-20 g-py-10"
+              type="button"
+            >
+              Загрузить
+            </button>
+          </div>
+        </div>
+
+        <!-- Название компании -->
+        <div class="form-group mb-0">
+          <label
+            class="g-color-gray-dark-v2 g-font-size-14 g-mb-8"
+            for="companyBrandingName"
+          >
+            Наименование в системе
+          </label>
+
+          <input
+            class="form-control g-rounded-5 g-px-12 g-py-10"
+            id="companyBrandingName"
+            type="text"
+            value="ТАИФ"
+          >
+        </div>
+
+      </div>
+      <!-- Содержимое закрыто -->
+
+    </div>
+  </div>
+</div>
+<!-- Модальное окно закрыто -->

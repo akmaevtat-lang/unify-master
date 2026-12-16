@@ -1,0 +1,106 @@
+<!-- Карточки ролей сотрудников в модальном окне приглашения по email -->
+
+<fieldset class="g-brd-none g-pa-0 g-mb-20">
+  <legend class="sr-only">Права сотрудника</legend>
+
+  <label class="d-flex align-items-center u-check
+         g-bg-white
+         g-brd-around g-brd-gray-light-v4
+         g-rounded-10
+         g-pa-15 g-pl-45
+         g-mb-10" data-role-card>
+    <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="roles[]" value="admin">
+
+    <div class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-15">
+      <i class="fa" data-check-icon="&#xf00c;"></i>
+    </div>
+
+    <span>
+      <strong class="d-block g-font-weight-500">
+        Администратор компании
+      </strong>
+
+      <small class="g-color-gray-dark-v5">
+        Управление сотрудниками, отделами, настройка профиля компании
+      </small>
+    </span>
+  </label>
+
+  <label class="d-flex align-items-center u-check
+         g-bg-white
+         g-brd-around g-brd-gray-light-v4
+         g-rounded-10
+         g-pa-15 g-pl-45
+         g-mb-10" data-role-card>
+
+    <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="roles[]" value="security">
+
+    <div class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-15">
+      <i class="fa" data-check-icon="&#xf00c;"></i>
+    </div>
+
+    <span>
+      <strong class="d-block g-font-weight-500">
+        Специалист службы безопасности
+      </strong>
+
+      <small class="g-color-gray-dark-v5">
+        Аналитика по участникам, просмотр процедур, журнала событий и действий сотрудников
+      </small>
+    </span>
+  </label>
+
+ <label class="d-flex align-items-center u-check
+         g-bg-primary-opacity-0_1
+         g-brd-around g-brd-primary
+         g-rounded-10
+         g-pa-15 g-pl-45
+         g-mb-10" data-role-card>
+    <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="roles[]" value="specialist" checked
+      data-specialist-role>
+
+    <div class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-15">
+      <i class="fa" data-check-icon="&#xf00c;"></i>
+    </div>
+
+    <span>
+      <strong class="d-block g-font-weight-500">
+        Специалист
+      </strong>
+
+      <small class="g-color-gray-dark-v5">
+        Работа с процедурами в выбранных направлениях
+      </small>
+    </span>
+  </label>
+
+  <label class="d-flex align-items-center u-check
+         g-bg-white
+         g-brd-around g-brd-gray-light-v4
+         g-rounded-10
+         g-pa-15 g-pl-45
+         g-mb-10" data-role-card>
+    <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="roles[]" value="observer"
+      data-observer-role>
+
+    <div class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-15">
+      <i class="fa" data-check-icon="&#xf00c;"></i>
+    </div>
+
+    <span>
+      <strong class="d-block g-font-weight-500">
+        Наблюдатель
+      </strong>
+
+      <small class="g-color-gray-dark-v5">
+        Просмотр данных, отчетов и аналитики без права действий
+      </small>
+    </span>
+  </label>
+
+  <p class="g-color-gray-dark-v5 g-font-size-12 g-mb-0">
+    <i class="fa fa-info-circle g-mr-5" aria-hidden="true"></i>
+    Наблюдатель не может совмещаться с другими правами
+  </p>
+
+</fieldset>

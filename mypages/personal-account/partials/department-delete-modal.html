@@ -1,0 +1,33 @@
+<!-- Подтверждение удаления отдела -->
+<div class="modal fade" id="departmentDeleteModal" tabindex="-1" role="dialog"
+  aria-labelledby="departmentDeleteModalTitle" aria-describedby="departmentDeleteModalDescription" aria-hidden="true">
+  <div class="modal-dialog g-max-width-500" role="document">
+    <div class="modal-content g-bg-white g-rounded-15 g-brd-none">
+      <div class="modal-header align-items-center g-brd-none g-px-20 g-py-20">
+        <h2 class="h5 g-font-weight-600 mb-0" id="departmentDeleteModalTitle">
+          Удалить отдел?
+        </h2>
+
+        <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body g-px-20 g-py-0">
+        <p class="g-color-gray-dark-v2 g-line-height-1_6 mb-0" id="departmentDeleteModalDescription">
+          Данные и настройки будут удалены невозвратно, сотрудники останутся без отдела.
+        </p>
+      </div>
+
+      <div class="modal-footer g-brd-none g-pa-20">
+        <button class="btn btn-link g-color-gray-dark-v2 g-mr-10" type="button" data-dismiss="modal">
+          Отмена
+        </button>
+        <button class="btn u-btn-red g-rounded-5 g-px-20 g-py-10" type="button" data-department-delete-confirm>
+          Удалить
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Подтверждение удаления отдела закрыто -->

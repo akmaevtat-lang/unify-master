@@ -1,0 +1,54 @@
+<!-- Приглашение сотрудников -->
+<div class="modal fade" id="employeesInviteModal" tabindex="-1" role="dialog"
+    aria-labelledby="employeesInviteModalTitle" aria-hidden="true">
+    <div class="modal-dialog g-max-width-500" role="document">
+        <div class="modal-content g-bg-gray-light-v5 g-rounded-15 g-brd-none">
+            <div class="modal-header align-items-center g-brd-none g-px-15 g-py-15">
+                <h2 class="h5 g-font-weight-600 mb-0" id="employeesInviteModalTitle">
+                    Пригласить сотрудников
+                </h2>
+
+                <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+
+            <div class="modal-body g-px-15 g-py-0">
+                <!-- Вкладки приглашения -->
+                <ul class="nav u-nav-v1-1 u-nav-primary g-brd-bottom g-brd-primary g-mb-20" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active g-bg-primary--active g-color-white--active g-rounded-5 g-rounded-bottom-0"
+                            id="inviteEmailTab" data-toggle="tab" href="#inviteEmailPane" role="tab"
+                            aria-controls="inviteEmailPane" aria-selected="true">
+                            <i class="fa fa-envelope g-mr-5" aria-hidden="true"></i>
+                            По почте
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link g-bg-primary--active g-color-white--active g-rounded-5 g-rounded-bottom-0"
+                            id="inviteLinkTab" data-toggle="tab" href="#inviteLinkPane" role="tab"
+                            aria-controls="inviteLinkPane" aria-selected="false">
+                            <i class="fa fa-link g-mr-5" aria-hidden="true"></i>
+                            По ссылке
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="inviteEmailPane" role="tabpanel"
+                        aria-labelledby="inviteEmailTab">
+                        <!-- Форма приглашения по почте -->
+                         <div data-include="../partials/employees-invite-email.html"></div>
+                    </div>
+
+                    <div class="tab-pane fade" id="inviteLinkPane" role="tabpanel" aria-labelledby="inviteLinkTab">
+                        <!-- Приглашение по ссылке -->
+                         <div data-include="../partials/employees-invite-link.html"></div>
+                    </div>
+                </div>
+                 <!-- Вкладки приглашения -->
+            </div>
+        </div>
+    </div>
+</div>

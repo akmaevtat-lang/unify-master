@@ -1,0 +1,72 @@
+<!-- Общий фильтр реестра компаний -->
+<div class="modal fade" id="registryFilterModal" tabindex="-1" role="dialog" aria-labelledby="registryFilterTitle" aria-hidden="true">
+  <div class="modal-dialog g-max-width-400" role="document">
+    <form class="modal-content g-bg-white g-rounded-15 g-brd-none" id="registryFilterForm">
+      <div class="modal-header align-items-center g-brd-none g-pa-20">
+        <h2 class="h5 g-font-weight-600 mb-0" id="registryFilterTitle">Фильтр</h2>
+        <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body g-px-20 g-py-0">
+        <div class="form-group g-mb-20">
+          <label class="g-mb-5" for="registryFilter-type">Вид компании</label>
+          <select class="u-select-v1 form-control form-control-md g-height-auto g-py-10 g-px-10 g-bg-white g-color-gray-dark-v2 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6" id="registryFilter-type" name="type" multiple data-placeholder="По умолчанию все" data-registry-select>
+            <option class="g-color-black g-brd-none" value="Производитель">Производитель</option>
+            <option class="g-color-black g-brd-none" value="Официальный дилер">Официальный дилер</option>
+            <option class="g-color-black g-brd-none" value="Поставщик">Поставщик</option>
+          </select>
+        </div>
+        <div class="form-group g-mb-20">
+          <label class="g-mb-5" for="registryFilter-sells">Продаёт</label>
+          <select class="u-select-v1 form-control form-control-md g-height-auto g-py-10 g-px-10 g-bg-white g-color-gray-dark-v2 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6" id="registryFilter-sells" name="sells" multiple data-placeholder="По умолчанию все" data-registry-select>
+            <option class="g-color-black g-brd-none" value="Товары">Товары</option>
+            <option class="g-color-black g-brd-none" value="Услуги">Услуги</option>
+            <option class="g-color-black g-brd-none" value="Сырьё и материалы">Сырьё и материалы</option>
+          </select>
+        </div>
+        <div class="form-group g-mb-20">
+          <label class="g-mb-5" for="registryFilter-buys">Покупает</label>
+          <select class="u-select-v1 form-control form-control-md g-height-auto g-py-10 g-px-10 g-bg-white g-color-gray-dark-v2 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6" id="registryFilter-buys" name="buys" multiple data-placeholder="По умолчанию все" data-registry-select>
+            <option class="g-color-black g-brd-none" value="Товары">Товары</option>
+            <option class="g-color-black g-brd-none" value="Услуги">Услуги</option>
+            <option class="g-color-black g-brd-none" value="Сырьё и материалы">Сырьё и материалы</option>
+          </select>
+        </div>
+        <div class="form-group g-mb-20">
+          <label class="g-mb-5" for="registryFilter-region">География присутствия</label>
+          <select class="u-select-v1 form-control form-control-md g-height-auto g-py-10 g-px-10 g-bg-white g-color-gray-dark-v2 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6" id="registryFilter-region" name="region" multiple data-placeholder="По умолчанию все" data-registry-select>
+            <option class="g-color-black g-brd-none" value="Республика Татарстан">Республика Татарстан</option>
+            <option class="g-color-black g-brd-none" value="Казань">Казань</option>
+            <option class="g-color-black g-brd-none" value="Москва">Москва</option>
+            <option class="g-color-black g-brd-none" value="Санкт-Петербург">Санкт-Петербург</option>
+            <option class="g-color-black g-brd-none" value="Нижний Новгород">Нижний Новгород</option>
+          </select>
+        </div>
+        <div class="g-mb-15">
+          <label class="form-check-inline u-check g-pl-25 mb-0">
+            <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="favorite">
+            <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0">
+              <i class="fa" data-check-icon="&#xf00c;"></i>
+            </span>
+            Избранные
+          </label>
+        </div>
+        <div class="g-mb-15">
+          <label class="form-check-inline u-check g-pl-25 mb-0">
+            <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="unreliable">
+            <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0">
+              <i class="fa" data-check-icon="&#xf00c;"></i>
+            </span>
+            Неблагонадёжные
+          </label>
+        </div>
+      </div>
+      <div class="modal-footer g-brd-none g-pa-20">
+        <button class="btn btn-link g-color-gray-dark-v2 g-mr-10" type="reset">Сброс</button>
+        <button class="btn u-btn-primary g-rounded-5 g-px-20 g-py-10" type="submit">Применить</button>
+      </div>
+    </form>
+  </div>
+</div>
+

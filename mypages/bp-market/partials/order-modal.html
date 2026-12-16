@@ -1,0 +1,33 @@
+<div class="modal fade" id="bpOrderModal" tabindex="-1" role="dialog"
+  aria-labelledby="bpOrderTitle" aria-describedby="bpOrderDemoNote" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <form class="modal-content g-rounded-15 g-brd-none" data-order-form>
+      <div class="modal-header align-items-start g-pa-20">
+        <h2 class="h5 g-font-weight-600 mb-0" id="bpOrderTitle">Оформить заявку на покупку</h2>
+        <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть форму заявки">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body g-pa-20">
+        <div class="form-group">
+          <label for="bpOrderLots">Количество лотов на покупку</label>
+          <input class="form-control g-rounded-5 g-brd-primary--focus" id="bpOrderLots" name="lots"
+            type="number" inputmode="numeric" min="1" step="1" placeholder="Введите количество лотов" required>
+        </div>
+        <div class="form-group">
+          <label for="bpOrderPrice" data-order-price-label>Цена за 1 т</label>
+          <input class="form-control g-rounded-5 g-brd-primary--focus" id="bpOrderPrice" name="price"
+            type="text" inputmode="decimal" placeholder="Введите цену" required>
+        </div>
+        <p class="g-font-weight-600 g-mb-5" data-order-total aria-live="polite"></p>
+        <p class="g-color-gray-dark-v3 g-font-size-13 mb-0" id="bpOrderDemoNote">
+          Демо-режим. Заявка сохранится в стакане до перезагрузки страницы.
+        </p>
+      </div>
+      <div class="modal-footer g-pa-20">
+        <button class="btn u-btn-outline-primary g-rounded-5" type="button" data-dismiss="modal">Отмена</button>
+        <button class="btn u-btn-primary g-rounded-5" type="submit">Купить</button>
+      </div>
+    </form>
+  </div>
+</div>

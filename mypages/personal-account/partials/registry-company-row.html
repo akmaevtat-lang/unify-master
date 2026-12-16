@@ -1,0 +1,114 @@
+<!-- Строка в реестре компаний -->
+
+<!-- Меню компании -->
+<td class="align-middle g-px-15 g-py-15">
+    <div class="dropdown">
+        <button class="btn btn-link
+             g-color-gray-dark-v4
+             g-pa-0" type="button" data-toggle="dropdown" data-boundary="viewport" aria-haspopup="true" aria-expanded="false"
+            aria-label="Действия с компанией">
+            <i class="fa fa-ellipsis-v" aria-hidden="true"></i>
+        </button>
+
+        <div class="dropdown-menu
+             g-min-width-220
+             g-brd-none g-rounded-5
+             u-shadow-v1-5
+             g-py-5">
+            <label class="dropdown-item u-check g-pl-40 g-py-8 mb-0">
+                <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" data-company-favorite>
+
+                <span class="u-check-icon-checkbox-v6
+                 g-absolute-centered--y g-left-15">
+                    <i class="fa" data-check-icon="&#xf00c;"></i>
+                </span>
+
+                Избранная
+            </label>
+
+            <label class="dropdown-item u-check g-pl-40 g-py-8 mb-0">
+                <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" data-company-unreliable>
+
+                <span class="u-check-icon-checkbox-v6
+                 g-absolute-centered--y g-left-15">
+                    <i class="fa" data-check-icon="&#xf00c;"></i>
+                </span>
+
+                Неблагонадёжная
+            </label>
+            <div class="d-none" data-registry-invited-actions>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item g-px-15 g-py-8" data-registry-invitation-draft>Открыть черновик приглашения</a>
+                <button class="dropdown-item g-color-red g-px-15 g-py-8" type="button"
+                    data-toggle="modal" data-target="#registryRemoveInvitedModal">
+                    Удалить из приглашённых
+                </button>
+            </div>
+        </div>
+    </div>
+</td>
+
+<!-- Компания -->
+<td class="align-middle g-min-width-300 g-px-15 g-py-15">
+    <div class="media align-items-center">
+        <img class="g-width-50 g-height-50
+         g-rounded-5
+         g-mr-15" src="../assets/img/company-logo.png" alt="" data-company-logo-output>
+        <span class="d-none align-items-center justify-content-center g-width-50 g-height-50 g-rounded-5
+          g-mr-15 g-bg-gray-light-v4 g-color-gray-dark-v4 flex-shrink-0" data-registry-company-placeholder>
+            <i class="fa fa-building g-font-size-24" aria-hidden="true"></i>
+        </span>
+
+        <div class="media-body">
+            <a class="d-inline-block
+               g-color-gray-dark-v2
+               g-color-primary--hover
+               g-font-weight-600
+               g-text-underline--none--hover
+               g-mb-3" href="../company/about-company-public.html" data-company-name-output>
+                Аэрофлот
+            </a>
+
+            <div class="g-color-gray-dark-v5 g-font-size-13" data-company-inn-output>
+                ИНН 123456789010
+            </div>
+
+            <!-- Выпадашка -->
+            <div class="g-mt-5" aria-label="Статусы компании">
+                <i class="fa fa-star g-color-yellow" aria-hidden="true" title="В избранном" data-favorite-indicator></i>
+                <span class="sr-only" data-favorite-label>
+                    В избранном
+                </span>
+                <i class="fa fa-exclamation-circle
+           g-color-red
+           g-ml-5
+           d-none" aria-hidden="true" title="В списке неблагонадёжных" data-unreliable-indicator></i>
+                <span class="sr-only d-none" data-unreliable-label>
+                    В списке неблагонадёжных
+                </span>
+                <i class="fa fa-envelope g-color-blue g-ml-5 d-none" aria-hidden="true"
+                    title="Приглашена, ожидается регистрация" data-registry-invited-indicator></i>
+                <span class="sr-only d-none" data-registry-invited-indicator>Приглашена, ожидается регистрация</span>
+            </div>
+            <!-- Выпадашка закрыты -->
+        </div>
+    </div>
+</td>
+
+<!-- Регион -->
+<td class="align-middle g-min-width-220 g-px-15 g-py-15" data-company-region-output>
+    Республика Татарстан, Казань
+</td>
+
+<td class="align-middle text-center text-nowrap g-px-10 g-py-15" data-company-own-results-output>—</td>
+<td class="align-middle text-center text-nowrap g-px-10 g-py-15" data-company-etp-results-output>—</td>
+<td class="align-middle g-px-10 g-py-15">
+    <input class="form-control form-control-sm g-rounded-5 g-brd-gray-light-v2" type="text"
+        data-registry-note="phone" aria-label="Телефон, личная заметка"
+        autocomplete="off" maxlength="250">
+</td>
+<td class="align-middle g-px-10 g-py-15">
+    <input class="form-control form-control-sm g-rounded-5 g-brd-gray-light-v2" type="text"
+        data-registry-note="email" aria-label="Email, личная заметка"
+        autocomplete="off" maxlength="250">
+</td>

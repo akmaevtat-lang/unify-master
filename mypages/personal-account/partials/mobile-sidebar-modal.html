@@ -1,0 +1,37 @@
+<!-- Мобильное меню личного кабинета -->
+<div
+  class="modal fade"
+  id="mobileSidebarModal"
+  tabindex="-1"
+  role="dialog"
+  aria-labelledby="mobileSidebarModalTitle"
+  aria-hidden="true"
+>
+  <div class="modal-dialog g-max-width-100x m-0" role="document">
+    <div
+      class="modal-content g-min-height-100vh g-bg-gray-light-v5 rounded-0 g-brd-none"
+    >
+      <div class="modal-header align-items-center g-brd-none g-px-20 g-py-15">
+        <h2
+          class="h4 g-font-weight-600 mb-0"
+          id="mobileSidebarModalTitle"
+        >
+          Личный кабинет
+        </h2>
+
+        <button
+          class="close g-font-size-30"
+          type="button"
+          data-dismiss="modal"
+          aria-label="Закрыть меню"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body g-px-20 g-py-20">
+        <div data-include="../partials/sidebar.html"></div>
+      </div>
+    </div>
+  </div>
+</div>

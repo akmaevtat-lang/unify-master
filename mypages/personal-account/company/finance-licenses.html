@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Лицензии | Финансы | Личный кабинет</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <div data-include="../partials/header.html"></div>
+    <div data-include="../partials/breadcrumbs.html" data-parent-title="Финансы"
+      data-parent-url="../company/finance.html" data-page-title="Лицензии"></div>
+
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="finance"></aside>
+
+          <div class="col-lg-9">
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+            <h1 class="sr-only">Финансы — Лицензии</h1>
+
+            <div data-include="../partials/finance-summary-acts.html"></div>
+            <div data-include="../partials/finance-tabs.html" data-active-tab="licenses" data-invoice-count="2"></div>
+
+            <section aria-labelledby="companyLicensesTitle">
+              <button class="btn btn-link d-block w-100 g-box-shadow-none g-pa-0 g-mt-20 g-mb-25" type="button"
+                data-toggle="modal" data-target="#licensesServicesModal" aria-controls="licensesServicesModal"
+                aria-label="Открыть тарифы и услуги">
+                <img class="img-fluid d-block w-100 g-rounded-15" src="../assets/img/finance-licenses-banner.png"
+                  width="825" height="155" alt="Расширьте возможности вашей компании — перейти к тарифам">
+              </button>
+
+              <h2 class="g-font-size-16 g-font-weight-600 g-color-gray-dark-v2 g-mb-20" id="companyLicensesTitle">
+                Мои лицензии
+              </h2>
+
+              <div data-include="../partials/finance-licenses-table.html"></div>
+              <div data-include="../partials/finance-acts-pagination.html"
+                data-total-label="Всего записей: 500"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="finance"></div>
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+  <div data-include="../partials/finance-licenses-services-modal.html"></div>
+
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+  <script src="../../../html/assets/js/hs.core.js"></script>
+  <script src="../../../html/assets/js/custom.js"></script>
+  <script src="../assets/js/includes.js?v=20261204-3"></script>
+</body>
+
+</html>

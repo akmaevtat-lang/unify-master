@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Отчет по участиям | Личный кабинет</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <div data-include="../partials/header.html"></div>
+
+    <div data-include="../partials/breadcrumbs.html" data-parent-title="Аналитика"
+      data-parent-url="../company/analytics.html" data-page-title="Отчет по участиям"></div>
+
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="analytics"></aside>
+
+          <div class="col-lg-9">
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+            <h1 class="h3 g-font-weight-600 g-color-gray-dark-v2 g-mb-20">
+              Отчет по участиям
+            </h1>
+
+            <!-- Пояснение к отчету -->
+            <section class="d-flex align-items-start g-bg-white g-rounded-15 g-pa-15 g-mb-20"
+              aria-labelledby="participationReportInfoTitle">
+              <i class="fa fa-info-circle g-color-primary g-font-size-16 g-mr-15 g-mt-3" aria-hidden="true"></i>
+              <div class="g-line-height-1_6">
+                <h2 class="sr-only" id="participationReportInfoTitle">Об отчете</h2>
+                <p class="mb-0">Отчет выдает информацию о процедурах, в которых участвовала компания за выбранный период.</p>
+                <p class="mb-0"><i class="fa fa-circle g-color-green g-mr-5" aria-hidden="true"></i>Зеленым — процедуры, где компания выбрана поставщиком</p>
+                <p class="mb-0"><i class="fa fa-circle g-color-yellow g-mr-5" aria-hidden="true"></i>Желтым — процедуры со статусом «Опубликован»</p>
+                <p class="mb-0"><i class="fa fa-circle g-color-red g-mr-5" aria-hidden="true"></i>Красным — процедуры, по которым начато формирование спецификации, но предложение не подано</p>
+              </div>
+            </section>
+
+            <!-- Фильтр отчета -->
+            <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20" aria-labelledby="participationReportFilterTitle">
+              <h2 class="sr-only" id="participationReportFilterTitle">Параметры отчета</h2>
+
+              <form action="#" method="get">
+                <div class="row align-items-end g-mx-minus-10">
+                  <div class="col-lg-6 g-px-10">
+                    <label class="g-color-gray-dark-v3 g-mb-5" for="participationStartDate">Дата процедуры</label>
+                    <div class="row g-mx-minus-5">
+                      <div class="col-md-6 g-px-5 g-mb-15">
+                        <div class="input-group">
+                          <div class="input-group-prepend">
+                            <span class="input-group-text g-height-45 g-bg-white g-color-gray-dark-v5 g-brd-gray-light-v2 g-brd-right-0 g-rounded-left-5">
+                              <i class="fa fa-calendar-o" aria-hidden="true"></i>
+                            </span>
+                          </div>
+                          <input class="form-control g-height-45 g-brd-gray-light-v2 g-brd-left-0 g-rounded-right-5 g-box-shadow-none"
+                            id="participationStartDate" name="startDate" type="text" placeholder="Начало периода">
+                        </div>
+                      </div>
+
+                      <div class="col-md-6 g-px-5 g-mb-15">
+                        <label class="sr-only" for="participationEndDate">Конец периода</label>
+                        <div class="input-group">
+                          <div class="input-group-prepend">
+                            <span class="input-group-text g-height-45 g-bg-white g-color-gray-dark-v5 g-brd-gray-light-v2 g-brd-right-0 g-rounded-left-5">
+                              <i class="fa fa-calendar-o" aria-hidden="true"></i>
+                            </span>
+                          </div>
+                          <input class="form-control g-height-45 g-brd-gray-light-v2 g-brd-left-0 g-rounded-right-5 g-box-shadow-none"
+                            id="participationEndDate" name="endDate" type="text" placeholder="Конец периода">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-4 g-px-10 g-mb-15">
+                    <label class="g-color-gray-dark-v3 g-mb-5" for="participationSector">Сектор</label>
+                    <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2" id="participationSector"
+                      name="sector">
+                      <option selected>Все</option>
+                      <option>Корпоративные закупки</option>
+                      <option>Биржевые продукты</option>
+                    </select>
+                  </div>
+
+                  <div class="col-lg-2 g-px-10 g-mb-15">
+                    <button class="btn g-bg-primary-opacity-0_1 g-color-primary g-font-weight-600 g-rounded-6 g-height-45 g-px-20"
+                      type="submit">
+                      Показать
+                    </button>
+                  </div>
+                </div>
+
+                <label class="d-flex align-items-center u-check g-pl-30 mb-0">
+                  <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" type="checkbox" name="selectedSupplier">
+                  <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0">
+                    <i class="fa" data-check-icon="&#xf00c;"></i>
+                  </span>
+                  <span>Выбран поставщиком</span>
+                </label>
+              </form>
+            </section>
+
+            <!-- Результаты отчета -->
+            <section aria-labelledby="participationReportResultsTitle">
+              <h2 class="sr-only" id="participationReportResultsTitle">Результаты отчета по участиям</h2>
+              <div data-include="../partials/analytics-participation-report-table.html"></div>
+              <div data-include="../partials/pagination.html"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="analytics"></div>
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+  <script src="../../../html/assets/js/hs.core.js"></script>
+  <script src="../../../html/assets/js/custom.js"></script>
+  <script src="../assets/js/includes.js"></script>
+</body>
+
+</html>

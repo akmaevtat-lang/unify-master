@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Отчет по сотрудникам | Личный кабинет</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <!-- Верхняя сервисная панель -->
+    <div data-include="../partials/header.html"></div>
+
+    <!-- Хлебные крошки -->
+    <div data-include="../partials/breadcrumbs.html" data-parent-title="Аналитика"
+      data-parent-url="../company/analytics.html" data-page-title="Отчет по сотрудникам"></div>
+
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+          <!-- Сайдбар -->
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="analytics"></aside>
+
+          <!-- Основное содержимое -->
+          <div class="col-lg-9">
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+            <h1 class="h3 g-font-weight-600 g-color-gray-dark-v2 g-mb-20">
+              Отчет по сотрудникам
+            </h1>
+
+            <!-- Параметры отчета -->
+            <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20" aria-labelledby="employeeReportFilterTitle">
+              <h2 class="sr-only" id="employeeReportFilterTitle">Параметры отчета</h2>
+
+              <form action="#" method="get">
+                <div class="form-group g-mb-20">
+                  <label class="g-color-gray-dark-v3 g-mb-5" for="reportEmployee">Исполнитель</label>
+                  <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2" id="reportEmployee"
+                    name="employee">
+                    <option selected>Иванов Иван Иванович</option>
+                    <option>Петров Виталий Витальевич</option>
+                    <option>Алексеев Андрей Викторович</option>
+                  </select>
+                </div>
+
+                <button class="btn u-btn-primary g-rounded-6 g-font-weight-600 g-px-20 g-py-10" type="submit">
+                  Сформировать
+                </button>
+              </form>
+            </section>
+
+            <!-- Результаты отчета -->
+            <section aria-labelledby="employeeReportResultsTitle">
+              <h2 class="sr-only" id="employeeReportResultsTitle">Результаты отчета по сотрудникам</h2>
+              <div data-include="../partials/analytics-employees-report-table.html"></div>
+              <div data-include="../partials/pagination.html"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Мобильный сайдбар -->
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="analytics"></div>
+
+  <!-- Выбор профиля -->
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+  <script src="../../../html/assets/js/hs.core.js"></script>
+  <script src="../../../html/assets/js/custom.js"></script>
+  <script src="../assets/js/includes.js"></script>
+</body>
+
+</html>

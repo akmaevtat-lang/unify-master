@@ -1,0 +1,75 @@
+<div data-auction-panel class="d-none">
+  <section class="g-bg-white g-brd-around g-brd-gray-light-v4 g-rounded-10 g-pa-15 g-pa-20--sm g-mb-15"
+    aria-label="Сведения о сессии">
+    <div class="d-flex flex-wrap align-items-center justify-content-between">
+      <div class="g-mr-15 g-my-3">
+        <strong class="g-color-gray-dark-v2" data-auction-value="label"></strong>
+        <span class="g-color-gray-dark-v3"> · Поставка <span data-auction-value="delivery"></span></span>
+      </div>
+      <span class="u-label g-bg-gray-light-v5 g-color-gray-dark-v3 g-rounded-20 g-my-3">Демонстрационные данные</span>
+    </div>
+    <p class="g-mt-8 mb-0" data-auction-value="seller"></p>
+  </section>
+
+  <div class="row">
+    <div class="col-lg-4 g-mb-15">
+      <section class="g-bg-white g-brd-around g-brd-gray-light-v4 g-rounded-10 g-pa-15 g-pa-20--sm h-100"
+        aria-labelledby="bpAuctionParamsTitle">
+        <h3 class="h6 g-color-gray-dark-v2 g-font-weight-600 g-mb-15" id="bpAuctionParamsTitle">Параметры торгов</h3>
+        <dl class="bp-auction-params mb-0" data-auction-params></dl>
+
+        <div class="g-mt-20 d-none" data-auction-buy>
+          <button class="btn u-btn-primary btn-block g-rounded-5" type="button" data-order-action="new"
+            aria-haspopup="dialog">
+            Оформить заявку на покупку
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <div class="col-lg-8 g-mb-15">
+      <section class="g-bg-white g-brd-around g-brd-gray-light-v4 g-rounded-10 h-100"
+        aria-labelledby="bpAuctionBookTitle">
+        <h3 class="h6 g-color-gray-dark-v2 g-font-weight-600 g-pa-15 g-pa-20--sm mb-0" id="bpAuctionBookTitle">Топ-лист</h3>
+        <div class="table-responsive" role="region" aria-label="Стакан заявок" tabindex="0">
+          <table class="table table-sm mb-0 bp-auction-book">
+            <thead class="g-bg-gray-light-v5">
+              <tr>
+                <th scope="col">№</th>
+                <th scope="col">Лоты</th>
+                <th scope="col" class="text-right">Цена за 1 т</th>
+                <th scope="col" class="text-right">Сумма</th>
+                <th scope="col"><span class="sr-only">Действия</span></th>
+              </tr>
+            </thead>
+            <tbody class="bp-book-offers" data-book-offers></tbody>
+            <tbody class="bp-book-bids" data-book-bids></tbody>
+          </table>
+        </div>
+        <p class="g-color-gray-dark-v3 g-font-size-13 g-pa-15 mb-0 d-none" role="status" data-order-feedback></p>
+      </section>
+    </div>
+  </div>
+
+  <section class="g-bg-white g-brd-around g-brd-gray-light-v4 g-rounded-10" aria-labelledby="bpAuctionDealsTitle">
+    <div class="d-flex flex-wrap align-items-center justify-content-between g-pa-15 g-pa-20--sm">
+      <h3 class="h6 g-color-gray-dark-v2 g-font-weight-600 g-mr-10 g-my-3" id="bpAuctionDealsTitle">Список сделок</h3>
+      <span class="g-font-size-13 g-color-gray-dark-v3" data-auction-deal-summary></span>
+    </div>
+    <div class="table-responsive" role="region" aria-label="Таблица сделок" tabindex="0">
+      <table class="table table-sm mb-0 bp-auction-deals">
+        <thead class="g-bg-gray-light-v5">
+          <tr>
+            <th scope="col">Время (МСК)</th>
+            <th scope="col" class="text-right">Лоты</th>
+            <th scope="col" class="text-right">Цена за 1 т</th>
+            <th scope="col" class="text-right">Сумма</th>
+            <th scope="col">Покупатель</th>
+          </tr>
+        </thead>
+        <tbody data-auction-deal-rows></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+

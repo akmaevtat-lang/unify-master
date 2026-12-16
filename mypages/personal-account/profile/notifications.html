@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <!-- Title -->
+  <title>Уведомления | Личный кабинет</title>
+
+  <!-- Required Meta Tags Always Come First -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <!-- CSS Global Compulsory -->
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+
+
+  <!-- CSS Unify -->
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+  <!-- CSS Customization -->
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <!-- Верхняя сервисная панель -->
+    <div data-include="../partials/header.html"></div>
+    <!-- Хлебные крошки -->
+    <div data-include="../partials/breadcrumbs.html" data-page-title="Уведомления"></div>
+    <!-- Сайдбар левый -->
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="profile"></aside>
+
+          <div class="col-lg-9">
+            <!-- Кнопка мобильного меню -->
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+            <div data-include="../partials/profile-tabs.html" data-active-tab="notifications"></div>
+
+            <!-- Заголовок страницы для доступности -->
+            <h1 class="sr-only">Уведомления</h1>
+            <!-- Ограничиваем ширину содержимого -->
+            <div class="row">
+              <div class="col-xl-8">
+                <!-- Информация о настройках -->
+                <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20" aria-labelledby="notificationSettingsTitle">
+                  <h2 class="h5 g-color-gray-dark-v2 g-mb-20" id="notificationSettingsTitle">
+                    Настройка уведомлений
+                  </h2>
+
+                  <p class="d-flex align-items-start g-mb-15">
+                    <i class="fa fa-envelope g-color-primary g-mr-15 g-mt-3" aria-hidden="true"></i>
+
+                    <span>
+                      Письма с приглашениями и рекомендациями будут приходить
+                      на адрес: <strong>eakmaev@taif.ru</strong>
+                    </span>
+                  </p>
+
+                  <p class="d-flex align-items-start g-mb-0">
+                    <i class="fa fa-history g-color-primary g-mr-15 g-mt-3" aria-hidden="true"></i>
+
+                    <span>
+                      Дата последнего изменения настроек: <strong>5 июня 2026 г., 19:35:27 (MSK)</strong>
+                    </span>
+                  </p>
+                </section>
+
+                <!-- Новости электронной торговой площадки -->
+                <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20">
+                  <label class="d-flex align-items-center g-mb-0 g-cursor-pointer" for="marketplaceNews">
+                    <!-- Переключатель Unify -->
+                    <span class="form-check-inline u-check g-mr-15 mx-0 mb-0">
+                      <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" id="marketplaceNews"
+                        name="marketplaceNews" type="checkbox">
+
+                      <span class="u-check-icon-radio-v7">
+                        <i class="d-inline-block"></i>
+                      </span>
+                    </span>
+
+                    <span>Новости электронно-торговой площадки</span>
+                  </label>
+                </section>
+                <!-- Новости компании закрыты-->
+                <!-- Уведомления под задачи компании -->
+                <section class="g-bg-white g-rounded-15 g-pa-20" aria-labelledby="companyNotificationsTitle">
+                  <!-- Заголовок карточки -->
+                  <h2 class="h5 g-color-gray-dark-v2 g-mb-20" id="companyNotificationsTitle">
+                    Уведомления под задачи компании
+                  </h2>
+
+                  <!-- Описание -->
+                  <p class="g-color-gray-dark-v4 g-mb-20">
+                    Получайте только релевантные приглашения.
+                    Настройте по категориям, компаниям и регионам
+                  </p>
+
+                  <!-- Выбор компании -->
+                  <div class="form-group g-mb-20">
+                    <label class="sr-only" for="notificationCompany">
+                      Компания
+                    </label>
+
+                    <select class="form-control g-height-45 g-rounded-6" id="notificationCompany"
+                      name="notificationCompany">
+                      <option value="taif">ТАИФ</option>
+                      <option value="taif-nk">ТАИФ-НК</option>
+                      <option value="online-contract">Онлайн-контракт</option>
+                    </select>
+                  </div>
+
+                  <!-- Настройка по тегам -->
+                  <div>
+                    <label class="d-flex align-items-center g-mb-15 g-cursor-pointer" for="notificationTagsToggle">
+                      <!-- Переключатель Unify -->
+                      <span class="form-check-inline u-check g-mr-15 mx-0 mb-0">
+                        <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" id="notificationTagsToggle"
+                          name="notificationTagsEnabled" type="checkbox" checked data-notification-toggle
+                          aria-controls="notificationTagsField" aria-expanded="true">
+
+                        <span class="u-check-icon-radio-v7">
+                          <i class="d-inline-block"></i>
+                        </span>
+                      </span>
+
+                      <span>По тегам</span>
+                    </label>
+
+                    <!-- Поле, которым управляет переключатель -->
+                    <div id="notificationTagsField" class="g-mb-20">
+                      <label class="sr-only" for="notificationTags">
+                        Выбранные теги
+                      </label>
+
+                      <!-- Мультиселектор с тегами Unify -->
+                      <div
+                        class="d-flex flex-wrap align-items-center g-min-height-45 g-brd-around g-brd-gray-light-v3 g-rounded-6 g-px-10 g-py-10"
+                        id="notificationTags">
+                        <!-- Первый тег -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Строительно-монтажные работы
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationTags[]" value="construction-installation">
+                        </span>
+
+                        <!-- Второй тег -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Электромонтажные работы
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationTags[]" value="electrical-installation">
+                        </span>
+
+                        <!-- Третий тег -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Строительство зданий и сооружений
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationTags[]" value="building-construction">
+                        </span>
+
+                        <!-- Четвёртый тег -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Нефть
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationTags[]" value="oil">
+                        </span>
+                      </div>
+
+                    </div>
+                  </div>
+                  <!-- Настройка по классификатору -->
+                  <div>
+                    <label class="d-flex align-items-center g-mb-15 g-cursor-pointer"
+                      for="notificationClassifierToggle">
+                      <!-- Переключатель Unify -->
+                      <span class="form-check-inline u-check g-mr-15 mx-0 mb-0">
+                        <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" id="notificationClassifierToggle"
+                          name="notificationClassifierEnabled" type="checkbox" checked data-notification-toggle
+                          aria-controls="notificationClassifierField" aria-expanded="true">
+
+                        <span class="u-check-icon-radio-v7">
+                          <i class="d-inline-block"></i>
+                        </span>
+                      </span>
+
+                      <span>По классификатору</span>
+                    </label>
+
+                    <!-- Значения классификатора -->
+                    <div class="g-mb-20" id="notificationClassifierField">
+                      <div
+                        class="d-flex flex-wrap align-items-center g-min-height-45 g-brd-around g-brd-gray-light-v3 g-rounded-6 g-px-10 g-py-6">
+                        <!-- Автомасла -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Автомасла
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationClassifier[]" value="motor-oils">
+                        </span>
+
+                        <!-- Индустриальные масла -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Индустриальные масла
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationClassifier[]" value="industrial-oils">
+                        </span>
+
+                        <!-- Нефтепродукты -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Нефтепродукты
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationClassifier[]" value="petroleum-products">
+                        </span>
+
+                        <!-- Спецжидкости -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Спецжидкости
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationClassifier[]" value="special-fluids">
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Настройка по компаниям -->
+                  <div>
+                    <label class="d-flex align-items-center g-mb-15 g-cursor-pointer" for="notificationCompaniesToggle">
+                      <!-- Переключатель Unify -->
+                      <span class="form-check-inline u-check g-mr-15 mx-0 mb-0">
+                        <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" id="notificationCompaniesToggle"
+                          name="notificationCompaniesEnabled" type="checkbox" checked data-notification-toggle
+                          aria-controls="notificationCompaniesField" aria-expanded="true">
+
+                        <span class="u-check-icon-radio-v7">
+                          <i class="d-inline-block"></i>
+                        </span>
+                      </span>
+
+                      <span>По компаниям</span>
+                    </label>
+
+                    <!-- Выбранные компании -->
+                    <div class="g-mb-20" id="notificationCompaniesField">
+                      <div
+                        class="d-flex flex-wrap align-items-center g-min-height-45 g-brd-around g-brd-gray-light-v3 g-rounded-6 g-px-10 g-py-6">
+                        <!-- Роснефть -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Роснефть
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationCompanies[]" value="rosneft">
+                        </span>
+
+                        <!-- Лукойл -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Лукойл
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationCompanies[]" value="lukoil">
+                        </span>
+
+                        <!-- Газпром Нефть -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Газпром Нефть
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationCompanies[]" value="gazprom-neft">
+                        </span>
+
+                        <!-- Башнефть -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Башнефть
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationCompanies[]" value="bashneft">
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Настройка по региону поставки -->
+                  <div>
+                    <label class="d-flex align-items-center g-mb-15 g-cursor-pointer" for="notificationRegionsToggle">
+                      <!-- Переключатель Unify -->
+                      <span class="form-check-inline u-check g-mr-15 mx-0 mb-0">
+                        <input class="g-hidden-xs-up g-pos-abs g-top-0 g-left-0" id="notificationRegionsToggle"
+                          name="notificationRegionsEnabled" type="checkbox" checked data-notification-toggle
+                          aria-controls="notificationRegionsField" aria-expanded="true">
+
+                        <span class="u-check-icon-radio-v7">
+                          <i class="d-inline-block"></i>
+                        </span>
+                      </span>
+
+                      <span>По региону поставки</span>
+                    </label>
+
+                    <!-- Выбранные регионы -->
+                    <div id="notificationRegionsField">
+                      <div
+                        class="d-flex flex-wrap align-items-center g-min-height-45 g-brd-around g-brd-gray-light-v3 g-rounded-6 g-px-10 g-py-6">
+                        <!-- Республика Адыгея -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Республика Адыгея
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationRegions[]" value="adygea">
+                        </span>
+
+                        <!-- Республика Татарстан -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Республика Татарстан
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationRegions[]" value="tatarstan">
+                        </span>
+
+                        <!-- Калининградская область -->
+                        <span
+                          class="u-tags-v1 d-inline-flex align-items-center g-bg-gray-light-v5 g-color-main g-brd-none g-rounded-6 g-mr-8 g-my-4 g-px-10 g-py-6">
+                          Калининградская область
+
+                          <i class="fa fa-times g-color-gray-light-v1 g-font-size-16 g-ml-8" aria-hidden="true"></i>
+
+                          <input type="hidden" name="notificationRegions[]" value="kaliningrad-region">
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Мобильный сайдбар -->
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="profile"></div>
+
+  <!-- JS Global Compulsory -->
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+
+
+  <!-- JS Unify -->
+  <script src="../../../html/assets/js/hs.core.js"></script>
+
+
+  <!-- JS Custom -->
+  <script src="../../../html/assets/js/custom.js"></script>
+  <!-- Загрузка общих частей страницы -->
+  <script src="../assets/js/includes.js"></script>
+  <!-- Логика мультиселекторов -->
+  <script src="../assets/js/multiselector.js"></script>
+</body>
+
+</html>

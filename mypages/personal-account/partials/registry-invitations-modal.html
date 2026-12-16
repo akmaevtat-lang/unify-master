@@ -1,0 +1,112 @@
+<div class="modal fade" id="registryAddCompanyModal" tabindex="-1" role="dialog"
+  aria-labelledby="registryAddCompanyTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-500" role="document">
+    <form class="modal-content g-bg-white g-rounded-15 g-brd-none" id="registryAddCompanyForm">
+      <div class="modal-header align-items-center g-brd-none g-pa-20">
+        <h2 class="h5 g-font-weight-600 mb-0" id="registryAddCompanyTitle">Добавить компанию</h2>
+        <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body g-px-20 g-py-0">
+        <div class="form-group">
+          <label for="registryCompanyInn">ИНН <span class="g-color-red" aria-hidden="true">*</span></label>
+          <input class="form-control g-rounded-5 g-brd-gray-light-v2" id="registryCompanyInn" name="inn"
+            type="text" inputmode="numeric" pattern="[0-9]{10}|[0-9]{12}" maxlength="12"
+            aria-describedby="registryCompanyInnHint" required>
+          <small class="form-text g-color-gray-dark-v3" id="registryCompanyInnHint">10 или 12 цифр</small>
+        </div>
+        <div class="alert alert-info d-none" role="status" data-registry-lookup>
+          <strong data-registry-lookup-status></strong>
+          <ul class="g-pl-20 g-mt-5 mb-0 d-none" data-registry-lookup-details></ul>
+        </div>
+
+        <fieldset class="mb-0 d-none" data-registry-company-fields disabled>
+          <div class="form-group">
+            <label for="registryCompanyName">Наименование <span class="g-color-red" aria-hidden="true">*</span></label>
+            <input class="form-control g-rounded-5 g-brd-gray-light-v2" id="registryCompanyName" name="companyName"
+              type="text" maxlength="200" pattern=".*\S.*" required>
+          </div>
+          <fieldset class="mb-0" data-registry-new-company-fields>
+            <div class="form-group">
+              <label for="registryCompanyPhone">Телефон <span class="g-color-red" aria-hidden="true">*</span></label>
+              <input class="form-control g-rounded-5 g-brd-gray-light-v2" id="registryCompanyPhone" name="phone"
+                type="tel" maxlength="40" pattern=".*[0-9].*" required>
+            </div>
+            <div class="form-group">
+              <label for="registryCompanyEmail">Email <span class="g-color-red" aria-hidden="true">*</span></label>
+              <input class="form-control g-rounded-5 g-brd-gray-light-v2" id="registryCompanyEmail" name="email"
+                type="email" maxlength="254" aria-describedby="registryCompanyEmailHint" required>
+              <small class="form-text g-color-gray-dark-v3" id="registryCompanyEmailHint">
+                После добавления можно открыть черновик приглашения в почтовом приложении.
+              </small>
+            </div>
+            <div class="form-group">
+              <label for="registryCompanyActivity">Сфера деятельности</label>
+              <input class="form-control g-rounded-5 g-brd-gray-light-v2" id="registryCompanyActivity" name="activity"
+                type="text" maxlength="200">
+            </div>
+            <div class="form-group">
+              <label for="registryCompanyType">Тип компании <span class="g-color-red" aria-hidden="true">*</span></label>
+              <select class="form-control g-rounded-5 g-brd-gray-light-v2" id="registryCompanyType" name="companyType" required>
+                <option value="Участник">Участник</option>
+                <option value="Производитель">Производитель</option>
+                <option value="Официальный дилер">Официальный дилер</option>
+                <option value="Поставщик">Поставщик</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="mb-0">
+            <legend class="g-font-size-14 g-mb-10">Отметки</legend>
+            <label class="d-flex align-items-center u-check g-pl-30 g-mb-10">
+              <input class="sr-only g-pos-abs g-top-0 g-left-0" type="checkbox" name="favorite">
+              <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0" aria-hidden="true">
+                <i class="fa" data-check-icon="&#xf00c;"></i>
+              </span>
+              Избранное
+            </label>
+            <label class="d-flex align-items-center u-check g-pl-30 mb-0">
+              <input class="sr-only g-pos-abs g-top-0 g-left-0" type="checkbox" name="unreliable">
+              <span class="u-check-icon-checkbox-v6 g-absolute-centered--y g-left-0" aria-hidden="true">
+                <i class="fa" data-check-icon="&#xf00c;"></i>
+              </span>
+              Неблагонадёжные
+            </label>
+          </fieldset>
+        </fieldset>
+        <p class="alert alert-danger d-none g-mt-15 mb-0" role="alert" data-registry-add-error></p>
+      </div>
+
+      <div class="modal-footer g-brd-none g-pa-20">
+        <button class="btn btn-link g-color-gray-dark-v2" type="button" data-dismiss="modal">Отмена</button>
+        <button class="btn u-btn-primary g-rounded-5 g-px-20 g-py-10" type="submit" disabled>Добавить</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal fade" id="registryRemoveInvitedModal" tabindex="-1" role="dialog"
+  aria-labelledby="registryRemoveInvitedTitle" aria-describedby="registryRemoveInvitedDescription" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-500" role="document">
+    <div class="modal-content g-bg-white g-rounded-15 g-brd-none">
+      <div class="modal-header align-items-center g-brd-none g-pa-20">
+        <h2 class="h5 g-font-weight-600 mb-0" id="registryRemoveInvitedTitle">Удалить приглашённую компанию?</h2>
+        <button class="close" type="button" data-dismiss="modal" aria-label="Закрыть">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body g-px-20 g-py-0">
+        <p class="mb-0" id="registryRemoveInvitedDescription">Компания «<span data-registry-remove-name></span>»
+          будет удалена из реестра и всех его вкладок.</p>
+        <p class="alert alert-danger d-none g-mt-15 mb-0" role="alert" data-registry-remove-error></p>
+      </div>
+      <div class="modal-footer g-brd-none g-pa-20">
+        <button class="btn btn-link g-color-gray-dark-v2" type="button" data-dismiss="modal">Отмена</button>
+        <button class="btn u-btn-red g-rounded-5 g-px-20 g-py-10" type="button"
+          data-registry-remove-confirm>Удалить</button>
+      </div>
+    </div>
+  </div>
+</div>

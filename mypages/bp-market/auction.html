@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Торговая сессия | Биржевые продукты</title>
+  <link rel="shortcut icon" href="../../html/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+  <link rel="stylesheet" href="../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../html/assets/css/unify-globals.css">
+  <link rel="stylesheet" href="assets/market.css">
+</head>
+<body class="g-bg-gray-light-v5">
+  <div data-include="../personal-account/partials/header.html" data-resolve-include-urls
+    data-active-tab="bp-market" data-tab-style="secondary"></div>
+  <div data-include="../personal-account/partials/breadcrumbs.html" data-page-title="Аукцион"
+    data-parent-title="Торговые сессии" data-parent-url="./index.html"
+    data-breadcrumb-root-title="Биржевые продукты" data-breadcrumb-root-url="./index.html"></div>
+
+  <main class="bp-market">
+    <a class="d-inline-flex align-items-center g-color-primary g-mb-15" href="./index.html">
+      <i class="fa fa-angle-left g-mr-8" aria-hidden="true"></i> К торговым сессиям
+    </a>
+    <h1 class="h3 g-color-gray-dark-v2 g-font-weight-600 g-mb-20" id="bpAuctionPageTitle">Торговая сессия</h1>
+    <p class="alert alert-warning d-none" id="bpAuctionNotFound" role="status">Торговая сессия не найдена.</p>
+    <div data-include="./partials/auction-content.html" data-auction-content></div>
+  </main>
+
+  <div data-include="./partials/order-modal.html"></div>
+
+  <script src="../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+  <script src="../personal-account/assets/js/includes.js"></script>
+  <script type="module" src="assets/auction.js"></script>
+</body>
+</html>

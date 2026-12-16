@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Акты и счета-фактуры | Финансы | Личный кабинет</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <div data-include="../partials/header.html"></div>
+    <div data-include="../partials/breadcrumbs.html" data-parent-title="Финансы"
+      data-parent-url="../company/finance.html" data-page-title="Акты и счета-фактуры"></div>
+
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="finance"></aside>
+
+          <div class="col-lg-9">
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+            <h1 class="sr-only">Финансы — Акты и счета-фактуры</h1>
+
+            <div data-include="../partials/finance-summary-acts.html"></div>
+            <div data-include="../partials/finance-tabs.html" data-active-tab="acts" data-invoice-count="2"></div>
+
+            <section aria-labelledby="actsDocumentsTitle">
+              <h2 class="sr-only" id="actsDocumentsTitle">Акты и счета-фактуры</h2>
+
+              <div class="g-py-20" data-include="../partials/finance-acts-tabs.html"
+                data-active-tab="documents" data-tab-style="secondary"></div>
+
+              <div data-include="../partials/finance-acts-documents-table.html"></div>
+              <div data-include="../partials/finance-acts-pagination.html"
+                data-total-label="Всего записей: 500"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="finance"></div>
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+  <div data-include="../partials/finance-document-request-modal.html"></div>
+
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+  <script src="../../../html/assets/js/hs.core.js"></script>
+  <script src="../../../html/assets/js/custom.js"></script>
+  <script src="../assets/js/includes.js?v=20261204-2"></script>
+</body>
+
+</html>

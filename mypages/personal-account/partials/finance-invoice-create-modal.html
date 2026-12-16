@@ -1,0 +1,64 @@
+<!-- Модальное окно формирования счета -->
+<div class="modal fade" id="invoiceCreateModal" tabindex="-1" role="dialog"
+  aria-labelledby="invoiceCreateModalTitle" aria-describedby="invoiceCreateModalDescription" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-400" role="document">
+    <div class="modal-content g-bg-white g-rounded-15 g-brd-none g-overflow-hidden u-shadow-v1-6">
+      <div class="modal-header align-items-center g-brd-none g-pa-15">
+        <h2 class="g-font-size-16 g-line-height-1_6 g-font-weight-600 g-color-gray-dark-v2 mb-0"
+          id="invoiceCreateModalTitle">
+          Формирование счета
+        </h2>
+
+        <button class="btn btn-link g-color-gray-dark-v3 g-font-size-20 g-box-shadow-none g-pa-0" type="button"
+          data-dismiss="modal"
+          aria-label="Закрыть окно">
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <form action="#" method="post">
+        <div class="modal-body g-px-15 g-pt-0 g-pb-20">
+          <div class="g-color-gray-dark-v2 g-font-size-14 g-line-height-1_6" id="invoiceCreateModalDescription">
+            <p class="g-mb-20">
+              Актуальную информацию о тарифах вы можете посмотреть на странице любой торгово-закупочной процедуры.
+            </p>
+
+            <p class="g-mb-20">
+              Также вы можете сформировать счет-оферту на обеспечительный платеж в этом окне.
+            </p>
+          </div>
+
+          <div class="form-group g-mb-20">
+            <label class="sr-only" for="invoiceSector">Сектор</label>
+            <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2 g-color-gray-dark-v3"
+              id="invoiceSector" name="sector" required>
+              <option value="" selected disabled>Выберите сектор</option>
+              <option value="kz">Сектор КЗ</option>
+              <option value="bp">Сектор БП</option>
+              <option value="rai">Сектор РАИ</option>
+            </select>
+          </div>
+
+          <div class="form-group mb-0">
+            <label class="sr-only" for="invoiceAmount">Сумма платежа</label>
+            <input class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2" id="invoiceAmount"
+              name="amount" type="number" min="0" step="0.01" placeholder="Сумма платежа" required>
+          </div>
+        </div>
+
+        <div class="modal-footer justify-content-end g-brd-none g-pa-15">
+          <button
+            class="btn btn-link g-height-45 g-color-primary g-font-weight-600 g-text-underline--none--hover g-box-shadow-none g-px-15 g-py-10"
+            type="button" data-dismiss="modal">
+            Отмена
+          </button>
+
+          <button class="btn u-btn-primary g-height-45 g-rounded-6 g-font-weight-600 g-px-15 g-py-10" type="button">
+            Сформировать счет-оферту в .pdf
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+<!-- Модальное окно формирования счета закрыто -->

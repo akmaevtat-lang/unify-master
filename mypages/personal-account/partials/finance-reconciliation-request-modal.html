@@ -1,0 +1,104 @@
+<!-- Модальное окно запроса акта сверки -->
+<div class="modal fade" id="reconciliationRequestModal" tabindex="-1" role="dialog"
+  aria-labelledby="reconciliationRequestModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered g-max-width-400" role="document">
+    <div class="modal-content g-bg-white g-rounded-15 g-brd-none g-overflow-hidden u-shadow-v1-6">
+      <div class="modal-header align-items-center g-brd-none g-pa-15">
+        <h2 class="g-font-size-16 g-line-height-1_6 g-font-weight-600 g-color-gray-dark-v2 mb-0"
+          id="reconciliationRequestModalTitle">
+          Запрос на формирование акта
+        </h2>
+
+        <button class="btn btn-link g-color-gray-dark-v3 g-font-size-20 g-box-shadow-none g-pa-0" type="button"
+          data-dismiss="modal" aria-label="Закрыть окно">
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <form action="#" method="post">
+        <div class="modal-body g-px-15 g-pt-0 g-pb-20">
+          <fieldset class="g-brd-none g-pa-0 g-mb-20">
+            <legend class="g-color-gray-dark-v3 g-font-size-14 g-font-weight-500 g-line-height-1_6 g-mb-5">
+              Период
+            </legend>
+
+            <div class="row g-mx-minus-5">
+              <div class="col-6 g-px-5">
+                <label class="sr-only" for="reconciliationPeriodStart">Начало периода</label>
+                <div class="input-group">
+                  <div class="input-group-prepend">
+                    <span
+                      class="input-group-text g-height-45 g-bg-white g-color-gray-dark-v5 g-brd-gray-light-v2 g-brd-right-0 g-rounded-left-5">
+                      <i class="fa fa-calendar-o" aria-hidden="true"></i>
+                    </span>
+                  </div>
+                  <input
+                    class="form-control g-height-45 g-brd-gray-light-v2 g-brd-left-0 g-rounded-right-5 g-box-shadow-none g-px-5"
+                    id="reconciliationPeriodStart" name="periodStart" type="text" placeholder="Начало периода"
+                    required>
+                </div>
+              </div>
+
+              <div class="col-6 g-px-5">
+                <label class="sr-only" for="reconciliationPeriodEnd">Конец периода</label>
+                <div class="input-group">
+                  <div class="input-group-prepend">
+                    <span
+                      class="input-group-text g-height-45 g-bg-white g-color-gray-dark-v5 g-brd-gray-light-v2 g-brd-right-0 g-rounded-left-5">
+                      <i class="fa fa-calendar-o" aria-hidden="true"></i>
+                    </span>
+                  </div>
+                  <input
+                    class="form-control g-height-45 g-brd-gray-light-v2 g-brd-left-0 g-rounded-right-5 g-box-shadow-none g-px-5"
+                    id="reconciliationPeriodEnd" name="periodEnd" type="text" placeholder="Конец периода"
+                    required>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-group g-mb-20">
+            <label class="g-color-gray-dark-v3 g-font-weight-500 g-mb-5" for="reconciliationDeliveryMethod">
+              Способ отправки
+            </label>
+            <select class="form-control g-height-45 g-rounded-6 g-brd-gray-light-v2"
+              id="reconciliationDeliveryMethod" name="deliveryMethod" required>
+              <option value="" selected disabled></option>
+              <option value="email">На e-mail</option>
+              <option value="post">На почту</option>
+              <option value="edo">ЭДО</option>
+            </select>
+          </div>
+
+          <div>
+            <p class="g-color-gray-dark-v3 g-line-height-1_6 g-mb-10">
+              Вы можете загрузить свой акт сверки для сравнения
+              <span class="g-color-gray-light-v1">(не обязательно)</span>
+            </p>
+
+            <label
+              class="btn g-bg-primary-opacity-0_1 g-color-primary g-color-primary--hover g-font-weight-600 g-rounded-6 g-px-15 g-py-10 mb-0"
+              for="reconciliationFile">
+              Выбрать файл
+            </label>
+            <input class="g-hidden-xs-up" id="reconciliationFile" name="reconciliationFile" type="file"
+              accept=".pdf,.doc,.docx,.xls,.xlsx">
+          </div>
+        </div>
+
+        <div class="modal-footer justify-content-end g-brd-none g-pa-15">
+          <button
+            class="btn btn-link g-height-45 g-color-primary g-font-weight-600 g-text-underline--none--hover g-box-shadow-none g-px-15 g-py-10"
+            type="button" data-dismiss="modal">
+            Отмена
+          </button>
+
+          <button class="btn u-btn-primary g-height-45 g-rounded-6 g-font-weight-600 g-px-15 g-py-10" type="button">
+            Отправить запрос
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+<!-- Модальное окно запроса акта сверки закрыто -->

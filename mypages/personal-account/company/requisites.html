@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <!-- Title -->
+  <title>Реквизиты компании | Личный кабинет</title>
+
+  <!-- Required Meta Tags Always Come First -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <!-- CSS Global Compulsory -->
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+  <!-- CSS Unify -->
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+  <!-- CSS Customization -->
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <!-- Верхняя сервисная панель -->
+    <div data-include="../partials/header.html"></div>
+    <!-- Хлебные крошки -->
+    <div data-include="../partials/breadcrumbs.html" data-page-title="Реквизиты"></div>
+    <!-- Сайдбар левый -->
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="company"></aside>
+
+          <div class="col-lg-9">
+            <!-- Кнопка мобильного меню -->
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+            <div data-include="../partials/company-tabs.html" data-active-tab="requisites"></div>
+
+            <h1 class="sr-only">Профиль компании — Реквизиты</h1>
+            <!-- Ограничиваем ширину содержимого -->
+            <div class="row">
+              <div class="col-xl-8">
+                <!-- Информационное сообщение -->
+                <div data-include="../partials/info-note.html"
+                  data-info-note="Данные используются для формирования документов. Некорректное заполнение может привести к ошибкам при подписании документов"></div>
+                <!-- Контакты -->
+                <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20" aria-labelledby="companyContactsTitle">
+                  <h2 class="h5 g-font-weight-600 g-color-gray-dark-v2 g-mb-20" id="companyContactsTitle">
+                    Контакты
+                  </h2>
+
+                  <!-- Телефон и добавочный номер -->
+                  <div class="row g-mx-minus-5">
+                    <div class="col-md-6 g-px-5 g-mb-15 g-mb-0--md">
+                      <div class="form-group mb-0">
+                        <label class="g-mb-5" for="companyPhone">
+                          Телефон
+                          <span class="g-color-red" aria-hidden="true">*</span>
+                        </label>
+
+                        <div class="input-group">
+                          <div class="input-group-prepend">
+                            <select
+                              class="form-control form-control-md g-width-100 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6 g-rounded-right-0"
+                              id="companyPhoneCountry" name="companyPhoneCountry" aria-label="Код страны">
+                              <option value="+7" selected>RU +7</option>
+                            </select>
+                          </div>
+
+                          <input
+                            class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6 g-rounded-left-0"
+                            id="companyPhone" name="companyPhone" type="tel" autocomplete="tel-national"
+                            value="(800) 555-00-10" required>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6 g-px-5">
+                      <div class="form-group mb-0">
+                        <label class="g-mb-5" for="companyPhoneExtension">
+                          Добавочный номер
+                        </label>
+
+                        <input
+                          class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                          id="companyPhoneExtension" name="companyPhoneExtension" type="text" inputmode="numeric"
+                          value="1234">
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Основной e-mail -->
+                  <div class="form-group g-mt-20 g-mb-15">
+                    <label class="g-mb-5" for="companyEmail">
+                      E-mail
+                    </label>
+
+                    <input
+                      class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companyEmail" name="companyEmail" type="email" autocomplete="email" value="info@taif.ru">
+                  </div>
+
+                  <!-- Дополнительный e-mail -->
+                  <div class="form-group g-mb-15">
+                    <label class="g-mb-5" for="companyAdditionalEmail">
+                      Доп. e-mail
+                    </label>
+
+                    <div class="d-flex align-items-center">
+                      <input
+                        class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                        id="companyAdditionalEmail" name="companyAdditionalEmail[]" type="email"
+                        value="zakupki@taif.ru">
+
+                      <button class="btn btn-link g-color-gray-dark-v4 g-color-red--hover g-ml-5 g-px-10" type="button"
+                        aria-label="Удалить дополнительный e-mail">
+                        <i class="fa fa-trash" aria-hidden="true"></i>
+                      </button>
+                    </div>
+                  </div>
+
+                  <button class="btn btn-link g-color-main g-color-primary--hover g-font-weight-500 g-pa-0"
+                    type="button">
+                    <i class="fa fa-plus g-mr-8" aria-hidden="true"></i>
+                    Добавить e-mail
+                  </button>
+                </section>
+                <!-- Контакты закрыты -->
+                <!-- Реквизиты компании -->
+                <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20" aria-labelledby="companyRequisitesTitle">
+                  <h2 class="h5 g-font-weight-600 g-color-gray-dark-v2 g-mb-20" id="companyRequisitesTitle">
+                    Реквизиты компании
+                  </h2>
+
+                  <div class="form-group g-mb-20">
+                    <label class="g-mb-5" for="authorizedPersonPosition">
+                      Должность уполномоченного лица
+                    </label>
+
+                    <input
+                      class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="authorizedPersonPosition" name="authorizedPersonPosition" type="text"
+                      value="Генеральный директор">
+                  </div>
+
+                  <div class="form-group g-mb-20">
+                    <label class="g-mb-5" for="authorizedPersonName">
+                      ФИО уполномоченного лица
+                    </label>
+
+                    <input
+                      class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="authorizedPersonName" name="authorizedPersonName" type="text"
+                      value="Галлямов Альберт Шаукатович">
+                  </div>
+                  <!-- Юридический адрес -->
+                  <div class="g-mb-20">
+                    <p class="g-mb-5">
+                      Юридический адрес
+                    </p>
+
+                    <p class="g-font-weight-600 g-line-height-1_5 mb-0">
+                      Российская Федерация, Тюменская область, Ханты-Мансийский автономный округ – Югра,
+                      г. Сургут, Восточный промышленный район, территория Северный промышленный узел,
+                      ул. Индустриальная, владение 47
+                    </p>
+                  </div>
+
+                  <!-- Фактический адрес -->
+                  <div class="form-group g-mb-20">
+                    <label class="g-mb-5" for="companyActualAddress">
+                      Фактический адрес
+                    </label>
+
+                    <textarea class="form-control g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companyActualAddress" name="companyActualAddress"
+                      rows="3">Республика Татарстан, г. Казань, ул. Николая Ершова, д. 28</textarea>
+                  </div>
+
+                  <!-- Почтовый адрес -->
+                  <div class="form-group mb-0">
+                    <label class="g-mb-5" for="companyPostalAddress">
+                      Почтовый адрес
+                    </label>
+
+                    <textarea class="form-control g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companyPostalAddress" name="companyPostalAddress"
+                      rows="3">Республика Татарстан, г. Казань, ул. Николая Ершова, д. 28</textarea>
+                  </div>
+                </section>
+                <!-- Реквизиты компании закрыты -->
+                <!-- Банковские реквизиты -->
+                <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20" aria-labelledby="companyBankDetailsTitle">
+                  <h2 class="h5 g-font-weight-600 g-color-gray-dark-v2 g-mb-20" id="companyBankDetailsTitle">
+                    Банковские реквизиты
+                  </h2>
+
+                  <!-- Наименование банка -->
+                  <div class="form-group g-mb-20">
+                    <label class="g-mb-5" for="companyBankName">
+                      Наименование банка
+                    </label>
+
+                    <select class="form-control form-control-md g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companyBankName" name="companyBankName">
+                      <option value="sberbank" selected>ПАО «Сбербанк»</option>
+                      <option value="vtb">Банк ВТБ (ПАО)</option>
+                      <option value="alfabank">АО «Альфа-Банк»</option>
+                    </select>
+                  </div>
+
+                  <!-- Адрес банка -->
+                  <div class="form-group g-mb-20">
+                    <label class="g-mb-5" for="companyBankAddress">
+                      Адрес банка
+                    </label>
+
+                    <textarea class="form-control g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companyBankAddress" name="companyBankAddress"
+                      rows="3">Республика Татарстан, г. Казань, ул. Николая Ершова, д. 28</textarea>
+                  </div>
+
+                  <!-- БИК -->
+                  <div class="form-group g-mb-20">
+                    <label class="g-mb-5" for="companyBankBik">
+                      БИК
+                    </label>
+
+                    <input
+                      class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companyBankBik" name="companyBankBik" type="text" inputmode="numeric" value="049205225">
+                  </div>
+
+                  <!-- Корреспондентский счет -->
+                  <div class="form-group g-mb-20">
+                    <label class="g-mb-5" for="companyCorrespondentAccount">
+                      Корреспондентский счет
+                    </label>
+
+                    <input
+                      class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companyCorrespondentAccount" name="companyCorrespondentAccount" type="text"
+                      inputmode="numeric" value="30101810400000000225">
+                  </div>
+
+                  <!-- Расчетный счет -->
+                  <div class="form-group mb-0">
+                    <label class="g-mb-5" for="companySettlementAccount">
+                      Расчетный счет
+                    </label>
+
+                    <input
+                      class="form-control form-control-md g-py-10 g-brd-gray-light-v2 g-brd-primary--focus g-rounded-6"
+                      id="companySettlementAccount" name="companySettlementAccount" type="text" inputmode="numeric"
+                      value="40702810900000000001">
+                  </div>
+                </section>
+                <!-- Банковские реквизиты закрыты -->
+              </div>
+            </div>
+
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+  <!-- Мобильный сайдбар -->
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="company"></div>
+
+  <!-- Выбор профиля -->
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+
+
+
+
+  <!-- JS Global Compulsory -->
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+
+  <!-- JS Unify -->
+  <script src="../../../html/assets/js/hs.core.js"></script>
+
+  <!-- JS Custom -->
+  <script src="../../../html/assets/js/custom.js"></script>
+  <!-- Загрузка общих частей страницы -->
+  <script src="../assets/js/includes.js"></script>
+</body>
+
+</html>

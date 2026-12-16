@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Финансы | Личный кабинет</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <!-- Верхняя сервисная панель -->
+    <div data-include="../partials/header.html"></div>
+
+    <!-- Хлебные крошки -->
+    <div data-include="../partials/breadcrumbs.html" data-parent-title="Финансы"
+      data-parent-url="../company/finance.html" data-page-title="История операций"></div>
+
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+          <!-- Сайдбар -->
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="finance"></aside>
+
+          <!-- Основное содержимое -->
+          <div class="col-lg-9">
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+            <h1 class="sr-only">Финансы — История операций</h1>
+
+            <!-- Сводка по финансам -->
+            <section class="g-mb-20" aria-label="Сводка по финансам">
+              <div class="row g-mx-minus-5">
+                <div class="col-md-4 g-px-8 g-mb-20">
+                  <article class="g-height-115 g-bg-white-opacity-0_7 g-rounded-15 g-pl-20 g-pr-10 g-py-15">
+                    <p class="g-color-gray-dark-v5 g-font-size-12 g-line-height-1_6 g-mb-5">Баланс</p>
+                    <h2 class="g-font-weight-400 g-color-gray-dark-v3 g-font-size-14 g-line-height-1_6 g-mb-5">
+                      Оплата с победы
+                    </h2>
+                    <strong class="d-block g-font-size-20 g-line-height-1_2 g-font-weight-600 g-color-red mb-0">
+                      -25 000.00 ₽
+                    </strong>
+                  </article>
+                </div>
+
+                <div class="col-md-4 g-px-8 g-mb-20">
+                  <div data-include="../partials/finance-security-balance-dropdown.html"></div>
+                </div>
+
+                <div class="col-md-4 g-px-8 g-mb-20">
+                  <article class="g-height-115 g-bg-white-opacity-0_7 g-rounded-15 g-pl-20 g-pr-10 g-py-15">
+                    <p class="g-color-gray-dark-v5 g-font-size-12 g-line-height-1_6 g-mb-5">Счета</p>
+                    <h2 class="g-font-weight-400 g-color-gray-dark-v3 g-font-size-14 g-line-height-1_6 g-mb-5">
+                      Счета к оплате
+                    </h2>
+                    <strong class="d-block g-font-size-20 g-line-height-1_2 g-font-weight-600 mb-0">6</strong>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- Вкладки финансов -->
+            <div data-include="../partials/finance-tabs.html" data-active-tab="operations"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Мобильный сайдбар -->
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="finance"></div>
+
+  <!-- Выбор профиля -->
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+  <script src="../../../html/assets/js/hs.core.js"></script>
+  <script src="../../../html/assets/js/custom.js"></script>
+  <script src="../assets/js/includes.js?v=20261204-1"></script>
+</body>
+
+</html>

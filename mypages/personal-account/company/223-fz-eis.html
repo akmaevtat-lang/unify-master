@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Настройка интеграции в ЕИС | 223-ФЗ | Личный кабинет</title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <link rel="shortcut icon" href="../../../html/favicon.ico">
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+  <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+  <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+  <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+  <main>
+    <div data-include="../partials/header.html"></div>
+
+    <div data-include="../partials/breadcrumbs.html" data-parent-title="223-ФЗ"
+      data-parent-url="../company/223-fz.html" data-page-title="Настройка интеграции в ЕИС"></div>
+
+    <section class="g-bg-gray-light-v5">
+      <div class="container g-py-30">
+        <div class="row">
+          <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+            data-active-item="law-223"></aside>
+
+          <div class="col-lg-9">
+            <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+            <h1 class="sr-only">Настройка интеграции в ЕИС</h1>
+
+            <div class="g-mb-20" data-include="../partials/law-223-tabs.html" data-active-tab="eis"></div>
+
+            <!-- Информация об интеграции -->
+            <section class="g-bg-white g-rounded-15 g-mb-20" aria-labelledby="eisInfoTitle">
+              <button
+                class="btn btn-link d-flex align-items-start justify-content-between w-100 g-color-main g-text-underline--none--hover g-box-shadow-none g-pa-20"
+                type="button" data-toggle="collapse" data-target="#eisInfoContent" aria-expanded="true"
+                aria-controls="eisInfoContent">
+                <span class="d-flex align-items-start text-left">
+                  <i class="fa fa-exclamation-circle g-color-primary g-font-size-16 g-mr-10 g-mt-3"
+                    aria-hidden="true"></i>
+                  <span id="eisInfoTitle">Укажите учетные данные ЕИС, чтобы настроить интеграцию с ЭТП</span>
+                </span>
+                <i class="fa fa-angle-up g-font-size-18 g-ml-15" aria-hidden="true"></i>
+              </button>
+
+              <div class="collapse show" id="eisInfoContent">
+                <div class="g-px-20 g-pb-20">
+                  <p class="g-mb-5">
+                    Интеграция с ЕИС нужна для обмена данными между ЭТП и официальным сайтом ЕИС
+                    (Единой Информационной Системой в сфере закупок) по закупкам 223-ФЗ.
+                  </p>
+                  <p class="mb-0">
+                    Перед настройкой рекомендуем ознакомиться с руководством пользователя 223-ФЗ на сайте ЕИС:
+                    “Документы” → “Обучающие материалы” →
+                    “<a class="g-color-primary" href="#!">Руководства пользователя 223-ФЗ</a>”
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Шаги настройки -->
+            <section class="g-bg-white g-rounded-15 g-pa-20" aria-labelledby="eisStepsTitle">
+              <h2 class="h5 g-font-weight-600 g-mb-20" id="eisStepsTitle">
+                Для настройки интеграции выполните следующие шаги
+              </h2>
+
+              <ol class="g-pl-20 mb-0">
+                <li class="g-mb-20">
+                  <a class="g-color-primary" href="#!">Войдите</a> в личный кабинет ЕИС.
+                </li>
+                <li class="g-mb-20">
+                  Убедитесь, что у пользователя в ЕИС есть роль “Администратор организации” или
+                  “Дополнительный администратор организации”.
+                </li>
+                <li class="g-mb-20">
+                  В разделе ЛК ЕИС “Настройки взаимодействия” включите работу с внешними системами и создайте
+                  логин и пароль для интеграции.
+                </li>
+                <li class="g-mb-20">
+                  В разделе “Сведения о закупках, получаемые из внешней системы” отметьте нужные виды сведений
+                  для передачи из ЭТП в ЕИС.
+                </li>
+                <li class="g-mb-20">
+                  В разделе “Сертификаты ключей проверки электронной подписи” добавьте сертификат ЭТП.
+                  Файл сертификата можно скачать <a class="g-color-primary" href="#!">по этой ссылке</a>.
+                </li>
+                <li>
+                  <p class="g-mb-10">
+                    Вернитесь на эту страницу ЭТП, укажите логин и пароль интеграции и нажмите “Сохранить”.
+                  </p>
+
+                  <form>
+                    <div class="row align-items-end">
+                      <div class="col-12 col-md-5 g-mb-15 g-mb-0--md">
+                        <label class="g-font-weight-500" for="eisLogin">
+                          Логин ЕИС <span class="g-color-red">*</span>
+                        </label>
+                        <input class="form-control g-rounded-6 g-brd-gray-light-v2 g-py-10" id="eisLogin"
+                          name="eisLogin" type="text" value="fz223" required>
+                      </div>
+
+                      <div class="col-12 col-md-5 g-mb-15 g-mb-0--md">
+                        <label class="g-font-weight-500" for="eisPassword">
+                          Пароль <span class="g-color-red">*</span>
+                        </label>
+                        <input class="form-control g-rounded-6 g-brd-gray-light-v2 g-py-10" id="eisPassword"
+                          name="eisPassword" type="password" value="password" required>
+                      </div>
+
+                      <div class="col-12 col-md-2">
+                        <button
+                          class="btn g-bg-primary-opacity-0_1 g-color-primary g-color-primary--hover g-rounded-6 g-font-weight-600 g-px-20 g-py-10"
+                          type="submit">
+                          Сохранить
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </li>
+              </ol>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="law-223"></div>
+  <div data-include="../partials/profile-switcher-modal.html"></div>
+
+  <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+  <script src="../../../html/assets/vendor/popper.min.js"></script>
+  <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+  <script src="../../../html/assets/js/hs.core.js"></script>
+  <script src="../../../html/assets/js/custom.js"></script>
+  <script src="../assets/js/includes.js"></script>
+</body>
+
+</html>

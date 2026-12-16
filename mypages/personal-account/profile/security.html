@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <!-- Title -->
+    <title>Безопасность | Личный кабинет</title>
+
+    <!-- Required Meta Tags Always Come First -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="../../../html/favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans%3A400%2C300%2C500%2C600%2C700">
+
+    <!-- CSS Global Compulsory -->
+    <link rel="stylesheet" href="../../../html/assets/vendor/bootstrap/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../../../html/assets/vendor/icon-awesome/css/font-awesome.min.css">
+
+    <!-- CSS Unify -->
+    <link rel="stylesheet" href="../../../html/assets/css/unify-core.css">
+    <link rel="stylesheet" href="../../../html/assets/css/unify-components.css">
+    <link rel="stylesheet" href="../../../html/assets/css/unify-globals.css">
+
+    <!-- CSS Customization -->
+    <link rel="stylesheet" href="../../../html/assets/css/custom.css">
+</head>
+
+<body class="g-bg-gray-light-v5">
+    <main>
+        <!-- Верхняя сервисная панель -->
+        <div data-include="../partials/header.html"></div>
+        <!-- Хлебные крошки -->
+        <div data-include="../partials/breadcrumbs.html" data-page-title="Безопасность"></div>
+        <!-- Сайдбар левый -->
+        <section class="g-bg-gray-light-v5">
+            <div class="container g-py-30">
+                <div class="row">
+
+                    <aside class="d-none d-lg-block col-lg-3 g-mb-30 g-mb-0--lg" data-include="../partials/sidebar.html"
+                        data-active-item="profile"></aside>
+
+                    <div class="col-lg-9">
+                        <!-- Кнопка мобильного меню -->
+                        <div data-include="../partials/mobile-sidebar-button.html"></div>
+
+                        <div data-include="../partials/profile-tabs.html" data-active-tab="security"></div>
+
+                        <!-- Заголовок страницы для доступности -->
+                        <h1 class="sr-only">Безопасность</h1>
+                        <!-- Содержимое вкладки «Безопасность» -->
+                        <div class="row">
+                            <div class="col-xl-8">
+
+                                <!-- Карточка логина -->
+                                <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20"
+                                    aria-labelledby="securityLoginTitle">
+                                    <!-- Заголовок карточки -->
+                                    <h2 class="h5 g-color-gray-dark-v2 g-mb-20" id="securityLoginTitle">
+                                        <i class="fa fa-user g-color-primary g-mr-10" aria-hidden="true"></i>
+
+                                        Логин
+                                    </h2>
+
+                                    <!-- Описание -->
+                                    <p class="g-color-gray-dark-v3 g-mb-20">
+                                        Ваш логин используется для входа в систему.
+                                        Разрешено использовать только латинские буквы,
+                                        цифры и спецсимволы
+                                    </p>
+
+                                    <!-- Поле логина -->
+                                    <div class="form-group g-mb-0">
+                                        <label for="securityLogin">
+                                            Логин
+                                            <span class="g-color-red">*</span>
+                                        </label>
+
+                                        <input class="form-control g-height-45 g-rounded-6" id="securityLogin"
+                                            name="login" type="text" value="eakmaev@taif.ru" autocomplete="username"
+                                            required>
+                                    </div>
+                                </section>
+
+                                <!-- Карточка пароля -->
+                                <section class="g-bg-white g-rounded-15 g-pa-20 g-mb-20"
+                                    aria-labelledby="securityPasswordTitle">
+                                    <!-- Заголовок карточки -->
+                                    <h2 class="h5 g-color-gray-dark-v2 g-mb-20" id="securityPasswordTitle">
+                                        <i class="fa fa-lock g-color-primary g-mr-10" aria-hidden="true"></i>
+
+                                        Пароль
+                                    </h2>
+
+                                    <!-- Требования к паролю -->
+                                    <div class="g-color-gray-dark-v3 g-mb-20">
+                                        <p class="g-mb-0">Пароль должен включать:</p>
+
+                                        <ul class="g-mb-0 g-pl-25">
+                                            <li>латинские символы</li>
+                                            <li>заглавные и строчные буквы (A-Z, a-z)</li>
+                                            <li>цифры (0-9)</li>
+                                            <li>спецсимволы (!, @, #, $, %)</li>
+                                        </ul>
+                                    </div>
+
+                                    <!-- Текущий пароль -->
+                                    <div class="form-group g-mb-15">
+                                        <label for="currentPassword">
+                                            Текущий пароль
+                                        </label>
+
+                                        <div class="g-pos-rel">
+                                            <input class="form-control g-height-45 g-rounded-6 g-pr-45"
+                                                id="currentPassword" name="currentPassword" type="password"
+                                                autocomplete="current-password">
+
+                                            <button
+                                                class="btn g-pos-abs g-top-0 g-right-0 g-width-45 g-height-45 g-bg-transparent g-brd-none g-color-gray-light-v1 g-box-shadow-none g-cursor-pointer"
+                                                type="button" data-password-toggle aria-controls="currentPassword"
+                                                aria-label="Показать текущий пароль" style="outline: none;">
+                                                <i class="fa fa-eye-slash" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Новый пароль -->
+                                    <div class="form-group g-mb-15">
+                                        <label for="newPassword">
+                                            Новый пароль
+                                        </label>
+
+                                        <div class="g-pos-rel">
+                                            <input class="form-control g-height-45 g-rounded-6 g-pr-45" id="newPassword"
+                                                name="newPassword" type="password" autocomplete="new-password">
+
+                                            <button
+                                                class="btn g-pos-abs g-top-0 g-right-0 g-width-45 g-height-45 g-bg-transparent g-brd-none g-color-gray-light-v1 g-box-shadow-none g-cursor-pointer"
+                                                type="button" data-password-toggle aria-controls="newPassword"
+                                                aria-label="Показать новый пароль" style="outline: none;">
+                                                <i class="fa fa-eye-slash" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Повтор нового пароля -->
+                                    <div class="form-group g-mb-20">
+                                        <label for="repeatPassword">
+                                            Повторите новый пароль
+                                        </label>
+
+                                        <div class="g-pos-rel">
+                                            <input class="form-control g-height-45 g-rounded-6 g-pr-45"
+                                                id="repeatPassword" name="repeatPassword" type="password"
+                                                autocomplete="new-password">
+
+                                            <button
+                                                class="btn g-pos-abs g-top-0 g-right-0 g-width-45 g-height-45 g-bg-transparent g-brd-none g-color-gray-light-v1 g-box-shadow-none g-cursor-pointer"
+                                                type="button" data-password-toggle aria-controls="repeatPassword"
+                                                aria-label="Показать повтор нового пароля" style="outline: none;">
+                                                <i class="fa fa-eye-slash" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Действия -->
+                                    <div class="d-flex flex-wrap align-items-center">
+                                        <button class="btn u-btn-primary g-rounded-6 g-mr-20 g-mb-10 g-mb-0--sm"
+                                            type="button" disabled>
+                                            Сменить пароль
+                                        </button>
+
+                                        <a class="g-color-primary g-color-primary--hover g-font-weight-600" href="#!">
+                                            Забыли пароль?
+                                        </a>
+                                    </div>
+                                </section>
+
+                                <!-- Удаление аккаунта -->
+                                <a class="d-inline-block g-color-primary g-color-primary--hover g-font-weight-600"
+                                    href="#!">
+                                    Удалить аккаунт
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+    <!-- Мобильный сайдбар -->
+    <div data-include="../partials/mobile-sidebar-modal.html" data-active-item="profile"></div>
+
+    <!-- Выбор профиля -->
+    <div data-include="../partials/profile-switcher-modal.html"></div>
+
+    <!-- JS Global Compulsory -->
+    <script src="../../../html/assets/vendor/jquery/jquery.min.js"></script>
+    <script src="../../../html/assets/vendor/jquery-migrate/jquery-migrate.min.js"></script>
+    <script src="../../../html/assets/vendor/popper.min.js"></script>
+    <script src="../../../html/assets/vendor/bootstrap/bootstrap.min.js"></script>
+
+
+    <!-- JS Unify -->
+    <script src="../../../html/assets/js/hs.core.js"></script>
+
+    <!-- JS Custom -->
+    <script src="../../../html/assets/js/custom.js"></script>
+    <!-- Загрузка общих частей страницы -->
+    <script src="../assets/js/includes.js"></script>
+</body>
+
+</html>

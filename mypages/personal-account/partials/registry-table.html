@@ -1,0 +1,193 @@
+<!-- Таблица реестра компаний -->
+<p class="alert alert-danger d-none g-mb-10" role="alert" data-registry-note-error></p>
+<div class="table-responsive g-bg-white g-rounded-15" tabindex="0" role="region" aria-label="Таблица реестра компаний">
+  <table class="table table-hover mb-0">
+    <thead>
+      <tr>
+        <th
+          class="g-width-40
+                 g-px-15 g-py-15
+                 g-brd-top-0
+                 g-brd-bottom g-brd-gray-light-v4"
+        >
+          <span class="sr-only">Действия</span>
+        </th>
+
+        <th
+          class="g-font-weight-500
+                 g-px-15 g-py-15
+                 g-brd-top-0
+                 g-brd-bottom g-brd-gray-light-v4"
+        >
+          Компания
+        </th>
+
+        <th
+          class="g-font-weight-500
+                 g-px-15 g-py-15
+                 g-brd-top-0
+                 g-brd-bottom g-brd-gray-light-v4"
+        >
+          Регион
+        </th>
+        <th class="text-center g-min-width-200 g-font-weight-500 g-px-10 g-py-15 g-brd-top-0
+          g-brd-bottom g-brd-gray-light-v4" scope="col">
+          Победы/участия в моих процедурах
+        </th>
+        <th class="text-center g-min-width-200 g-font-weight-500 g-px-10 g-py-15 g-brd-top-0
+          g-brd-bottom g-brd-gray-light-v4" scope="col">
+          Победы/участия на ЭТП
+        </th>
+        <th class="g-min-width-170 g-font-weight-500 g-px-10 g-py-15 g-brd-top-0
+          g-brd-bottom g-brd-gray-light-v4" scope="col">Телефон</th>
+        <th class="g-min-width-200 g-font-weight-500 g-px-10 g-py-15 g-brd-top-0
+          g-brd-bottom g-brd-gray-light-v4" scope="col">Email</th>
+      </tr>
+    </thead>
+
+    <tbody data-registry-company-list>
+      <!-- Типы, направления и статистика в этих строках — демонстрационные данные. -->
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Акрон"
+        data-company-own-results="1/3"
+        data-company-etp-results="5/18"
+        data-company-type="Производитель"
+        data-company-sells="Сырьё и материалы"
+        data-company-buys="Товары, Услуги"
+        data-company-inn="123456789010"
+        data-company-region="Республика Татарстан, Казань, ещё 10"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="false"
+        data-company-unreliable="false"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Аэрофлот"
+        data-company-own-results="0/2"
+        data-company-etp-results="3/11"
+        data-company-type="Поставщик"
+        data-company-sells="Услуги"
+        data-company-buys="Товары, Услуги"
+        data-company-inn="7712040126"
+        data-company-region="Республика Татарстан, Казань"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="true"
+        data-company-unreliable="false"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Вкусно — и точка"
+        data-company-own-results="0/0"
+        data-company-etp-results="1/4"
+        data-company-type="Поставщик"
+        data-company-sells="Товары, Услуги"
+        data-company-buys="Сырьё и материалы"
+        data-company-inn="9705127937"
+        data-company-region="Казань"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="false"
+        data-company-unreliable="true"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Газпром"
+        data-company-own-results="2/5"
+        data-company-etp-results="12/34"
+        data-company-type="Производитель"
+        data-company-sells="Сырьё и материалы"
+        data-company-buys="Товары, Услуги"
+        data-company-inn="7736050003"
+        data-company-region="Казань"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="true"
+        data-company-unreliable="false"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Дом.РФ"
+        data-company-own-results="1/2"
+        data-company-etp-results="4/9"
+        data-company-type="Поставщик"
+        data-company-sells="Услуги"
+        data-company-buys="Услуги"
+        data-company-inn="7729355614"
+        data-company-region="Москва"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="true"
+        data-company-unreliable="true"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Ингосстрах"
+        data-company-own-results="1/4"
+        data-company-etp-results="6/23"
+        data-company-type="Поставщик"
+        data-company-sells="Услуги"
+        data-company-buys="Товары, Услуги"
+        data-company-inn="7705042179"
+        data-company-region="Казань"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="false"
+        data-company-unreliable="false"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Интер РАО"
+        data-company-own-results="0/3"
+        data-company-etp-results="4/16"
+        data-company-type="Производитель"
+        data-company-sells="Услуги"
+        data-company-buys="Сырьё и материалы"
+        data-company-inn="2320109650"
+        data-company-region="Казань"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="false"
+        data-company-unreliable="false"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Лента"
+        data-company-own-results="2/4"
+        data-company-etp-results="7/20"
+        data-company-type="Поставщик"
+        data-company-sells="Товары"
+        data-company-buys="Товары, Услуги"
+        data-company-inn="7814148471"
+        data-company-region="Санкт-Петербург"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="false"
+        data-company-unreliable="false"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Лукойл"
+        data-company-own-results="1/5"
+        data-company-etp-results="10/28"
+        data-company-type="Производитель"
+        data-company-sells="Сырьё и материалы"
+        data-company-buys="Товары, Услуги"
+        data-company-inn="7708004767"
+        data-company-region="Нижний Новгород"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="false"
+        data-company-unreliable="false"></tr>
+
+      <tr data-include="../partials/registry-company-row.html"
+        data-company-name="Магнит"
+        data-company-own-results="0/1"
+        data-company-etp-results="2/8"
+        data-company-type="Официальный дилер, Поставщик"
+        data-company-sells="Товары"
+        data-company-buys="Товары, Услуги"
+        data-company-inn="2309085638"
+        data-company-region="Москва"
+        data-company-logo="../assets/img/company-logo.png"
+        data-company-url="../company/about-company-public.html"
+        data-company-favorite="false"
+        data-company-unreliable="false"></tr>
+    </tbody>
+  </table>
+  <p class="text-center g-color-gray-dark-v5 g-pa-20 mb-0 d-none" role="status" data-registry-empty>Компании не найдены. Измените условия поиска или сбросьте фильтр.</p>
+</div>
+<!-- Таблица реестра компаний закрыта -->
